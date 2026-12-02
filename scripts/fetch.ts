@@ -74,7 +74,32 @@ function dedupeActivities(list: Activity[]): Activity[] {
     const prev = byTitle.get(key);
     if (!prev || a.start > prev.start) byTitle.set(key, a);
   }
-  return [...byTitle.values()];
+
+  // 同一标题下若同时有「整体区间」和「某一期区间」（跃迁其一/其二常见），
+  // 丢弃被更窄区间包含的超集，只留精确的那条。
+  const groups = new Map<string, Activity[]>();
+  for (const a of byTitle.values()) {
+    const key = `${a.game}|${a.kind}|${a.name}`;
+    const arr = groups.get(key) ?? [];
+    arr.push(a);
+    groups.set(key, arr);
+  }
+
+  const out: Activity[] = [];
+  for (const arr of groups.values()) {
+    const endOf = (a: Activity) => a.end ?? '9999-12-31T23:59:00+08:00';
+    for (const a of arr) {
+      const isSuper = arr.some(
+        (b) =>
+          b !== a &&
+          a.start <= b.start &&
+          endOf(a) >= endOf(b) &&
+          !(a.start === b.start && a.end === b.end),
+      );
+      if (!isSuper) out.push(a);
+    }
+  }
+  return out;
 }
 
 async function main(): Promise<void> {
@@ -112,7 +137,8 @@ async function main(): Promise<void> {
         const oldList = old?.games[adapter.game] ?? [];
         const byId = new Map(oldList.map((a) => [a.id, a]));
         for (const a of fetched) byId.set(a.id, a);
-        const unique = Array.from(byId.values()).filter((a) => isRecent(a, nowMs));
+        // 合并旧条目后再去一次重，旧数据里的超集也会被精确区间替换掉
+        const unique = dedupeActivities(Array.from(byId.values())).filter((a) => isRecent(a, nowMs));
 
         if (fetched.length === 0 && oldList.length) {
           // 解析结果为空，多半是页面结构变了；沿用旧数据并给出警告
