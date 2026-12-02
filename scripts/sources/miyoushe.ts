@@ -395,7 +395,8 @@ async function fetchForumPosts(gids: number, forumId: number): Promise<RawPost[]
 
     const res = await fetchJson<ApiResp<ForumListData>>(url, {
       headers: { Referer: REFERER },
-      timeoutMs: 15000,
+      timeoutMs: 20000,
+      retries: 3,
     });
     if (res.retcode !== 0 || !res.data) break;
 

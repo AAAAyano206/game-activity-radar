@@ -36,7 +36,7 @@ async function doFetch(url: string, opts: FetchOpts = {}): Promise<Response> {
     } catch (err) {
       clearTimeout(timer);
       lastErr = err;
-      if (attempt < retries) await new Promise((r) => setTimeout(r, 800 * (attempt + 1)));
+      if (attempt < retries) await new Promise((r) => setTimeout(r, 1000 * 2 ** attempt));
     }
   }
   throw lastErr instanceof Error ? lastErr : new Error(String(lastErr));
