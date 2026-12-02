@@ -9,20 +9,21 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 24
-      - name: hoyolab news detail
+      - name: hoyolab paging
         run: |
           set +e
           UA='Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36'
           node --input-type=module -e "
             const H={Referer:'https://www.hoyolab.com/','x-rpc-language':'zh-cn','User-Agent':'$UA'};
-            const get=async(u)=>{try{const r=await fetch(u,{headers:H,signal:AbortSignal.timeout(15000)});const t=await r.text();return {status:r.status, body:t};}catch(e){return {status:0, body:'ERR '+e.message+' '+(e.cause?.message||'')};}};
-            for (const gid of [2,6,8]) {
-              const u='https://bbs-api-os.hoyolab.com/community/post/wapi/getNewsList?gids='+gid+'&type=1&page_size=20';
-              const r=await get(u);
-              let n=-1, id='';
-              try { const j=JSON.parse(r.body); n=(j.data?.list||[]).length; id=j.data?.list?.[0]?.post?.post_id||''; } catch {}
-              console.log('news gid='+gid, r.status, 'count='+n, 'first='+id);
+            const get=async(u)=>{const r=await fetch('https://bbs-api-os.hoyolab.com/community'+u,{headers:H,signal:AbortSignal.timeout(15000)});return JSON.parse(await r.text());};
+            const j1=await get('/post/wapi/getNewsList?gids=2&type=1&page_size=20');
+            const l1=j1.data.list||[]; const last=j1.data.last_id, isLast=j1.data.is_last;
+            console.log('page1 count='+l1.length, 'last_id='+JSON.stringify(last), 'is_last='+isLast, 'first='+l1[0]?.post?.post_id);
+            if (last) {
+              const j2=await get('/post/wapi/getNewsList?gids=2&type=1&page_size=20&last_id='+encodeURIComponent(last));
+              const l2=j2.data.list||[];
+              console.log('page2 count='+l2.length, 'first='+l2[0]?.post?.post_id, 'is_last='+j2.data.is_last, 'last_id='+JSON.stringify(j2.data.last_id));
             }
-            const r=await get('https://bbs-api-os.hoyolab.com/community/post/wapi/getPostFull?post_id=47618004&read=1');
-            console.log('postfull', r.status, r.body.slice(0,220));
+            const jt=await get('/post/wapi/getNewsList?gids=2&type=1&page_size=50');
+            console.log('page_size50 count='+((jt.data.list||[]).length), 'is_last='+jt.data.is_last);
           "
