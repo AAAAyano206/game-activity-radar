@@ -9,17 +9,20 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 24
-      - name: hoyolab news
+      - name: hoyolab news detail
         run: |
           set +e
           UA='Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36'
           node --input-type=module -e "
             const H={Referer:'https://www.hoyolab.com/','x-rpc-language':'zh-cn','User-Agent':'$UA'};
-            const get=async(u)=>{try{const r=await fetch(u,{headers:H,signal:AbortSignal.timeout(15000)});const t=await r.text();return r.status+' '+t.slice(0,500);}catch(e){return 'ERR '+e.message+' '+(e.cause?.message||'');}};
-            for (const [u,label] of [
-              ['https://bbs-api-os.hoyolab.com/community/post/wapi/getNewsList?gids=2&type=1','H-new-ys-a'],
-              ['https://bbs-api-os.hoyolab.com/community/post/wapi/getNewsList?gids=6&type=1','H-new-hsr-a'],
-              ['https://bbs-api-os.hoyolab.com/community/post/wapi/getNewsList?gids=8&type=1','H-new-zzz-a'],
-              ['https://bbs-api-os.hoyolab.com/community/post/wapi/getNewsList?gids=2&type=3','H-new-ys-n'],
-            ]) console.log(label, '=>', await get(u));
+            const get=async(u)=>{try{const r=await fetch(u,{headers:H,signal:AbortSignal.timeout(15000)});const t=await r.text();return {status:r.status, body:t};}catch(e){return {status:0, body:'ERR '+e.message+' '+(e.cause?.message||'')};}};
+            for (const gid of [2,6,8]) {
+              const u='https://bbs-api-os.hoyolab.com/community/post/wapi/getNewsList?gids='+gid+'&type=1&page_size=20';
+              const r=await get(u);
+              let n=-1, id='';
+              try { const j=JSON.parse(r.body); n=(j.data?.list||[]).length; id=j.data?.list?.[0]?.post?.post_id||''; } catch {}
+              console.log('news gid='+gid, r.status, 'count='+n, 'first='+id);
+            }
+            const r=await get('https://bbs-api-os.hoyolab.com/community/post/wapi/getPostFull?post_id=47618004&read=1');
+            console.log('postfull', r.status, r.body.slice(0,220));
           "
