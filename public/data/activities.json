@@ -1,75 +1,6 @@
 {
-  "generatedAt": "2026-12-02T05:01:43.742Z",
+  "generatedAt": "2026-12-02T05:06:04.962Z",
   "games": {
-    "arknights": [
-      {
-        "id": "arknights:4916",
-        "game": "arknights",
-        "name": "[限定寻访·庆典]【将雪投火】限时寻访即将开启",
-        "kind": "banner",
-        "start": "2026-11-01T12:00:00+08:00",
-        "end": "2026-11-15T03:59:00+08:00",
-        "guide": "活动期间【限定寻访·庆典】-【将雪投火】寻访开启，该寻访中以下干员出现率上升",
-        "source": "https://ak.hypergryph.com/news/4916",
-        "rawTitle": "[限定寻访·庆典]【将雪投火】限时寻访即将开启"
-      },
-      {
-        "id": "arknights:0787",
-        "game": "arknights",
-        "name": "2026感谢庆典即将开启",
-        "kind": "event",
-        "start": "2026-11-01T12:00:00+08:00",
-        "end": "2026-11-22T03:59:00+08:00",
-        "reward": "乌萨斯汇编集（使用后随机获得指定养成素材）、高级养成素材、龙门币、作战记录等",
-        "guide": "活动期间将开放「时间啊，向前！」活动关卡，玩家可通过活动关卡作战、战时新闻委员会、活动任务及活动商店兑换获取相关活动奖励",
-        "source": "https://ak.hypergryph.com/news/0787",
-        "rawTitle": "[活动预告]2026感谢庆典即将开启"
-      },
-      {
-        "id": "arknights:2808",
-        "game": "arknights",
-        "name": "SideStory「雪山降临1101」复刻即将开启",
-        "kind": "event",
-        "start": "2026-11-22T04:00:00+08:00",
-        "end": "2026-12-06T03:59:00+08:00",
-        "reward": "应急救援包（使用后随机获得指定养成素材）、高级养成素材、龙门币、作战记录等",
-        "guide": "活动期间将开放「雪山降临1101」活动关卡，玩家可通过活动关卡作战、喀兰贸易技术研发部、活动任务及活动商店兑换获取相关活动奖励",
-        "source": "https://ak.hypergryph.com/news/2808",
-        "rawTitle": "[活动预告]SideStory「雪山降临1101」复刻即将开启"
-      },
-      {
-        "id": "arknights:6239",
-        "game": "arknights",
-        "name": "12月02日06:00版本更新停机维护公告",
-        "kind": "version",
-        "start": "2026-12-02T06:00:00+08:00",
-        "end": "2026-12-02T12:00:00+08:00",
-        "source": "https://ak.hypergryph.com/news/6239",
-        "rawTitle": "[明日方舟]12月02日06:00版本更新停机维护公告"
-      },
-      {
-        "id": "arknights:8560",
-        "game": "arknights",
-        "name": "「星星不愿入睡」创作征集活动开启",
-        "kind": "event",
-        "start": "2026-12-02T12:00:00+08:00",
-        "end": "2027-01-04T23:59:00+08:00",
-        "source": "https://ak.hypergryph.com/news/8560",
-        "rawTitle": "「星星不愿入睡」创作征集活动开启"
-      },
-      {
-        "id": "arknights:4913",
-        "game": "arknights",
-        "name": "SideStory「星星不愿入睡」限时活动即将开启",
-        "kind": "event",
-        "start": "2026-12-02T12:00:00+08:00",
-        "end": "2026-12-23T03:59:00+08:00",
-        "reward": "活动干员【★★★★★：初旬】、【梦途休憩小屋】家具（部分）、模组养成材料、「小仙女的赠礼」等",
-        "guide": "活动期间将开放「星星不愿入睡」活动关卡，玩家可通过活动关卡作战、完成相关活动任务以及活动商店获取相关活动奖励",
-        "source": "https://ak.hypergryph.com/news/4913",
-        "rawTitle": "[活动预告]SideStory「星星不愿入睡」限时活动即将开启"
-      }
-    ],
     "wuwa": [
       {
         "id": "wuwa:5569:0",
@@ -220,6 +151,75 @@
         "end": "2026-12-21T03:59:00+08:00",
         "source": "https://mc.kurogames.com/main/news/detail/5779",
         "rawTitle": "「旧梦凋零的百合」3.8版本内容说明"
+      }
+    ],
+    "arknights": [
+      {
+        "id": "arknights:4916",
+        "game": "arknights",
+        "name": "[限定寻访·庆典]【将雪投火】限时寻访即将开启",
+        "kind": "banner",
+        "start": "2026-11-01T12:00:00+08:00",
+        "end": "2026-11-15T03:59:00+08:00",
+        "guide": "活动期间【限定寻访·庆典】-【将雪投火】寻访开启，该寻访中以下干员出现率上升",
+        "source": "https://ak.hypergryph.com/news/4916",
+        "rawTitle": "[限定寻访·庆典]【将雪投火】限时寻访即将开启"
+      },
+      {
+        "id": "arknights:0787",
+        "game": "arknights",
+        "name": "2026感谢庆典即将开启",
+        "kind": "event",
+        "start": "2026-11-01T12:00:00+08:00",
+        "end": "2026-11-22T03:59:00+08:00",
+        "reward": "乌萨斯汇编集（使用后随机获得指定养成素材）、高级养成素材、龙门币、作战记录等",
+        "guide": "活动期间将开放「时间啊，向前！」活动关卡，玩家可通过活动关卡作战、战时新闻委员会、活动任务及活动商店兑换获取相关活动奖励",
+        "source": "https://ak.hypergryph.com/news/0787",
+        "rawTitle": "[活动预告]2026感谢庆典即将开启"
+      },
+      {
+        "id": "arknights:2808",
+        "game": "arknights",
+        "name": "SideStory「雪山降临1101」复刻即将开启",
+        "kind": "event",
+        "start": "2026-11-22T04:00:00+08:00",
+        "end": "2026-12-06T03:59:00+08:00",
+        "reward": "应急救援包（使用后随机获得指定养成素材）、高级养成素材、龙门币、作战记录等",
+        "guide": "活动期间将开放「雪山降临1101」活动关卡，玩家可通过活动关卡作战、喀兰贸易技术研发部、活动任务及活动商店兑换获取相关活动奖励",
+        "source": "https://ak.hypergryph.com/news/2808",
+        "rawTitle": "[活动预告]SideStory「雪山降临1101」复刻即将开启"
+      },
+      {
+        "id": "arknights:6239",
+        "game": "arknights",
+        "name": "12月02日06:00版本更新停机维护公告",
+        "kind": "version",
+        "start": "2026-12-02T06:00:00+08:00",
+        "end": "2026-12-02T12:00:00+08:00",
+        "source": "https://ak.hypergryph.com/news/6239",
+        "rawTitle": "[明日方舟]12月02日06:00版本更新停机维护公告"
+      },
+      {
+        "id": "arknights:8560",
+        "game": "arknights",
+        "name": "「星星不愿入睡」创作征集活动开启",
+        "kind": "event",
+        "start": "2026-12-02T12:00:00+08:00",
+        "end": "2027-01-04T23:59:00+08:00",
+        "source": "https://ak.hypergryph.com/news/8560",
+        "rawTitle": "「星星不愿入睡」创作征集活动开启"
+      },
+      {
+        "id": "arknights:4913",
+        "game": "arknights",
+        "name": "SideStory「星星不愿入睡」限时活动即将开启",
+        "kind": "event",
+        "start": "2026-12-02T12:00:00+08:00",
+        "end": "2026-12-23T03:59:00+08:00",
+        "reward": "活动干员【★★★★★：初旬】、【梦途休憩小屋】家具（部分）、模组养成材料、「小仙女的赠礼」等",
+        "guide": "活动期间将开放「星星不愿入睡」活动关卡，玩家可通过活动关卡作战、完成相关活动任务以及活动商店获取相关活动奖励",
+        "source": "https://ak.hypergryph.com/news/4913",
+        "rawTitle": "[活动预告]SideStory「星星不愿入睡」限时活动即将开启"
       }
     ],
     "endfield": [
@@ -408,6 +408,99 @@
         "rawTitle": "3.4版本限时频段"
       }
     ],
+    "genshin": [
+      {
+        "id": "genshin:79322732",
+        "game": "genshin",
+        "name": "「坏灭肇始之时」7.2版本更新说明",
+        "kind": "version",
+        "start": "2026-11-04T06:00:00+08:00",
+        "end": "2026-11-04T11:00:00+08:00",
+        "reward": "完成任务获得：「基捷鸡」、「鱼子酱布林饼」、「雪色夜曲」。 ○「至冬」NPC「莎别夏」：「酸辣杂拌汤」。 2. 新增特色料理： ○米提亚特色料理：「『能量补充餐』」。 ○瓦列里特色料理：「『应急防御墙』」。 3. 新增「至冬·冰与苍星的圣都",
+        "source": "https://www.miyoushe.com/ys/article/79322732",
+        "rawTitle": "「坏灭肇始之时」7.2版本更新说明"
+      },
+      {
+        "id": "genshin:79287288",
+        "game": "genshin",
+        "name": "「灵圣纪行」活动说明",
+        "kind": "event",
+        "start": "2026-11-04T06:00:00+08:00",
+        "end": "2026-12-14T03:59:00+08:00",
+        "source": "https://www.miyoushe.com/ys/article/79287288",
+        "rawTitle": "「灵圣纪行」活动说明"
+      },
+      {
+        "id": "genshin:79312623",
+        "game": "genshin",
+        "name": "7.2版本活动祈愿预告第一期",
+        "kind": "banner",
+        "start": "2026-11-04T06:00:00+08:00",
+        "end": "2026-11-24T17:59:00+08:00",
+        "source": "https://www.miyoushe.com/ys/article/79312623",
+        "rawTitle": "7.2版本活动祈愿预告第一期"
+      },
+      {
+        "id": "genshin:79448861",
+        "game": "genshin",
+        "name": "「幽境危战」活动：紊乱地脉挑战",
+        "kind": "event",
+        "start": "2026-11-11T10:00:00+08:00",
+        "end": "2026-12-15T03:59:00+08:00",
+        "source": "https://www.miyoushe.com/ys/article/79448861",
+        "rawTitle": "「幽境危战」活动：紊乱地脉挑战"
+      },
+      {
+        "id": "genshin:79640409",
+        "game": "genshin",
+        "name": "「压力方块粉碎计划」活动：挖掘挑战",
+        "kind": "event",
+        "start": "2026-11-20T10:00:00+08:00",
+        "end": "2026-11-30T03:59:00+08:00",
+        "source": "https://www.miyoushe.com/ys/article/79640409",
+        "rawTitle": "「压力方块粉碎计划」活动：挖掘挑战"
+      },
+      {
+        "id": "genshin:79735862",
+        "game": "genshin",
+        "name": "7.2版本活动祈愿预告第二期",
+        "kind": "banner",
+        "start": "2026-11-24T18:00:00+08:00",
+        "end": "2026-12-15T14:59:00+08:00",
+        "source": "https://www.miyoushe.com/ys/article/79735862",
+        "rawTitle": "7.2版本活动祈愿预告第二期"
+      },
+      {
+        "id": "genshin:79766514",
+        "game": "genshin",
+        "name": "「厉影定格录」活动：留影挑战",
+        "kind": "event",
+        "start": "2026-11-27T10:00:00+08:00",
+        "end": "2026-12-07T03:59:00+08:00",
+        "source": "https://www.miyoushe.com/ys/article/79766514",
+        "rawTitle": "「厉影定格录」活动：留影挑战"
+      },
+      {
+        "id": "genshin:79798779",
+        "game": "genshin",
+        "name": "「奇域拾光季」——《原神》网页活动上线！",
+        "kind": "event",
+        "start": "2026-11-27T12:00:00+08:00",
+        "end": "2026-12-08T03:59:00+08:00",
+        "source": "https://www.miyoushe.com/ys/article/79798779",
+        "rawTitle": "「奇域拾光季」——《原神》网页活动上线！"
+      },
+      {
+        "id": "genshin:79836279",
+        "game": "genshin",
+        "name": "「游赏耀星·漫兴」参与获得缤纷惊喜礼盒代币「奇丽凝晶」",
+        "kind": "event",
+        "start": "2026-11-30T10:00:00+08:00",
+        "end": "2026-12-14T03:59:00+08:00",
+        "source": "https://www.miyoushe.com/ys/article/79836279",
+        "rawTitle": "「游赏耀星·漫兴」参与获得缤纷惊喜礼盒代币「奇丽凝晶」"
+      }
+    ],
     "hsr": [
       {
         "id": "hsr:79191334",
@@ -501,136 +594,46 @@
         "source": "https://www.miyoushe.com/sr/article/79878794",
         "rawTitle": "4.7版本活动跃迁（其二）"
       }
-    ],
-    "genshin": [
-      {
-        "id": "genshin:79322732",
-        "game": "genshin",
-        "name": "「坏灭肇始之时」7.2版本更新说明",
-        "kind": "version",
-        "start": "2026-11-04T06:00:00+08:00",
-        "end": "2026-11-04T11:00:00+08:00",
-        "reward": "完成任务获得：「基捷鸡」、「鱼子酱布林饼」、「雪色夜曲」。 ○「至冬」NPC「莎别夏」：「酸辣杂拌汤」。 2. 新增特色料理： ○米提亚特色料理：「『能量补充餐』」。 ○瓦列里特色料理：「『应急防御墙』」。 3. 新增「至冬·冰与苍星的圣都",
-        "source": "https://www.miyoushe.com/ys/article/79322732",
-        "rawTitle": "「坏灭肇始之时」7.2版本更新说明"
-      },
-      {
-        "id": "genshin:79287288",
-        "game": "genshin",
-        "name": "「灵圣纪行」活动说明",
-        "kind": "event",
-        "start": "2026-11-04T06:00:00+08:00",
-        "end": "2026-12-14T03:59:00+08:00",
-        "source": "https://www.miyoushe.com/ys/article/79287288",
-        "rawTitle": "「灵圣纪行」活动说明"
-      },
-      {
-        "id": "genshin:79312623",
-        "game": "genshin",
-        "name": "7.2版本活动祈愿预告第一期",
-        "kind": "banner",
-        "start": "2026-11-04T06:00:00+08:00",
-        "end": "2026-11-24T17:59:00+08:00",
-        "source": "https://www.miyoushe.com/ys/article/79312623",
-        "rawTitle": "7.2版本活动祈愿预告第一期"
-      },
-      {
-        "id": "genshin:79448861",
-        "game": "genshin",
-        "name": "「幽境危战」活动：紊乱地脉挑战",
-        "kind": "event",
-        "start": "2026-11-11T10:00:00+08:00",
-        "end": "2026-12-15T03:59:00+08:00",
-        "source": "https://www.miyoushe.com/ys/article/79448861",
-        "rawTitle": "「幽境危战」活动：紊乱地脉挑战"
-      },
-      {
-        "id": "genshin:79640409",
-        "game": "genshin",
-        "name": "「压力方块粉碎计划」活动：挖掘挑战",
-        "kind": "event",
-        "start": "2026-11-20T10:00:00+08:00",
-        "end": "2026-11-30T03:59:00+08:00",
-        "source": "https://www.miyoushe.com/ys/article/79640409",
-        "rawTitle": "「压力方块粉碎计划」活动：挖掘挑战"
-      },
-      {
-        "id": "genshin:79735862",
-        "game": "genshin",
-        "name": "7.2版本活动祈愿预告第二期",
-        "kind": "banner",
-        "start": "2026-11-24T18:00:00+08:00",
-        "end": "2026-12-15T14:59:00+08:00",
-        "source": "https://www.miyoushe.com/ys/article/79735862",
-        "rawTitle": "7.2版本活动祈愿预告第二期"
-      },
-      {
-        "id": "genshin:79766514",
-        "game": "genshin",
-        "name": "「厉影定格录」活动：留影挑战",
-        "kind": "event",
-        "start": "2026-11-27T10:00:00+08:00",
-        "end": "2026-12-07T03:59:00+08:00",
-        "source": "https://www.miyoushe.com/ys/article/79766514",
-        "rawTitle": "「厉影定格录」活动：留影挑战"
-      },
-      {
-        "id": "genshin:79798779",
-        "game": "genshin",
-        "name": "「奇域拾光季」——《原神》网页活动上线！",
-        "kind": "event",
-        "start": "2026-11-27T12:00:00+08:00",
-        "end": "2026-12-08T03:59:00+08:00",
-        "source": "https://www.miyoushe.com/ys/article/79798779",
-        "rawTitle": "「奇域拾光季」——《原神》网页活动上线！"
-      },
-      {
-        "id": "genshin:79836279",
-        "game": "genshin",
-        "name": "「游赏耀星·漫兴」参与获得缤纷惊喜礼盒代币「奇丽凝晶」",
-        "kind": "event",
-        "start": "2026-11-30T10:00:00+08:00",
-        "end": "2026-12-14T03:59:00+08:00",
-        "source": "https://www.miyoushe.com/ys/article/79836279",
-        "rawTitle": "「游赏耀星·漫兴」参与获得缤纷惊喜礼盒代币「奇丽凝晶」"
-      }
     ]
   },
   "status": {
-    "arknights": {
-      "game": "arknights",
-      "ok": true,
-      "fetchedAt": "2026-12-02T05:01:43.742Z",
-      "count": 6
-    },
     "wuwa": {
       "game": "wuwa",
       "ok": true,
-      "fetchedAt": "2026-12-02T05:01:43.742Z",
+      "fetchedAt": "2026-12-02T05:06:04.962Z",
       "count": 15
+    },
+    "arknights": {
+      "game": "arknights",
+      "ok": true,
+      "fetchedAt": "2026-12-02T05:06:04.962Z",
+      "count": 6
     },
     "endfield": {
       "game": "endfield",
       "ok": true,
-      "fetchedAt": "2026-12-02T05:01:43.742Z",
+      "fetchedAt": "2026-12-02T05:06:04.962Z",
       "count": 8
     },
     "zzz": {
       "game": "zzz",
-      "ok": true,
-      "fetchedAt": "2026-12-02T05:01:43.742Z",
+      "ok": false,
+      "fetchedAt": "2026-12-02T05:06:04.962Z",
+      "error": "fetch failed（cause: Connect Timeout Error (attempted addresses: 182.51.127.60:443, 182.51.127.61:443, 182.51.127.55:443, 182.51.127.54:443, 182.51.127.56:443, 182.51.127.57:443, 182.51.127.62:443, 182.51.127.63:443, timeout: 10000ms)）",
       "count": 10
-    },
-    "hsr": {
-      "game": "hsr",
-      "ok": true,
-      "fetchedAt": "2026-12-02T05:01:43.742Z",
-      "count": 9
     },
     "genshin": {
       "game": "genshin",
-      "ok": true,
-      "fetchedAt": "2026-12-02T05:01:43.742Z",
+      "ok": false,
+      "fetchedAt": "2026-12-02T05:06:04.962Z",
+      "error": "fetch failed（cause: Connect Timeout Error (attempted addresses: 182.51.127.61:443, 182.51.127.54:443, 182.51.127.56:443, 182.51.127.63:443, 182.51.127.57:443, 182.51.127.62:443, 182.51.127.60:443, 182.51.127.55:443, timeout: 10000ms)）",
+      "count": 9
+    },
+    "hsr": {
+      "game": "hsr",
+      "ok": false,
+      "fetchedAt": "2026-12-02T05:06:04.962Z",
+      "error": "fetch failed（cause: Connect Timeout Error (attempted addresses: 182.51.127.61:443, 182.51.127.62:443, 182.51.127.55:443, 182.51.127.54:443, 182.51.127.56:443, 182.51.127.60:443, 182.51.127.57:443, 182.51.127.63:443, timeout: 10000ms)）",
       "count": 9
     }
   }
