@@ -2,7 +2,10 @@
 
 > 六款游戏的活动时间轴，一眼看清今天该做哪个、哪天结束喵 ᓚᘏᗢ
 
-![status](https://img.shields.io/badge/status-in%20progress-yellow)
+[![Deploy to Pages](https://github.com/AAAAyano206/game-activity-radar/actions/workflows/deploy.yml/badge.svg?branch=main)](https://github.com/AAAAyano206/game-activity-radar/actions/workflows/deploy.yml)
+[![Fetch activities](https://github.com/AAAAyano206/game-activity-radar/actions/workflows/fetch.yml/badge.svg?branch=main)](https://github.com/AAAAyano206/game-activity-radar/actions/workflows/fetch.yml)
+
+**线上地址**：<https://aaaayano206.github.io/game-activity-radar/>（手机浏览器也能打开）
 
 **覆盖游戏**：原神 · 崩坏：星穹铁道 · 绝区零 · 明日方舟 · 明日方舟：终末地 · 鸣潮
 
@@ -71,8 +74,7 @@ npm run preview
 
 ## 部署
 
-1. 推到 GitHub。
-2. 仓库 Settings → Pages → Source 选 GitHub Actions。
-3. `fetch.yml` 会定时更新数据并提交；前端构建后可托管在 GitHub Pages。
+- `Deploy to GitHub Pages`：推送到 `main` 时构建并发布到 GitHub Pages（Settings → Pages → Source 已设为 GitHub Actions）。
+- `Fetch activities`：每 6 小时（UTC 0/6/12/18 点）抓取一次，提交数据后自动重新构建部署；也可以手动触发。
 
 > 提醒功能依赖浏览器 Notification API，页面打开时才会触发。
