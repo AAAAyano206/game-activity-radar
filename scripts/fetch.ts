@@ -142,7 +142,7 @@ async function main(): Promise<void> {
 
         if (fetched.length === 0 && oldList.length) {
           // 解析结果为空，多半是页面结构变了；沿用旧数据并给出警告
-          games[adapter.game] = oldList;
+          games[adapter.game] = dedupeActivities(oldList);
           status[adapter.game] = {
             game: adapter.game,
             ok: false,
@@ -166,7 +166,7 @@ async function main(): Promise<void> {
           err instanceof Error && err.cause instanceof Error ? `（cause: ${err.cause.message}）` : '';
         const msg = (err instanceof Error ? err.message : String(err)) + cause;
         const oldList = old?.games[adapter.game] ?? [];
-        games[adapter.game] = oldList;
+        games[adapter.game] = dedupeActivities(oldList);
         status[adapter.game] = {
           game: adapter.game,
           ok: false,

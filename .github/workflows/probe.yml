@@ -1,0 +1,21 @@
+name: Probe miyoushe
+
+on: workflow_dispatch
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: curl reachability
+        run: |
+          set +e
+          for u in \
+            "https://bbs-api.miyoushe.com/post/wapi/getForumPostList?forum_id=28&gids=2&size=1" \
+            "https://bbs-api-static.miyoushe.com/post/wapi/getForumPostList?forum_id=28&gids=2&size=1" \
+            "https://bbs-api-static.miyoushe.com/post/wapi/getPostFull?post_id=79466344&read=1" \
+            "https://api.miyoushe.com" \
+            "https://webstatic.mihoyo.com" \
+            "https://bbs-api.mihoyo.com/post/wapi/getForumPostList?forum_id=28&gids=2&size=1" ; do
+            code=$(curl -s -o /tmp/out -w '%{http_code}' --max-time 12 "$u" 2>/dev/null)
+            echo "$u -> $code | $(head -c 100 /tmp/out 2>/dev/null | tr -d '\n')"
+          done
