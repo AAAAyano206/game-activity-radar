@@ -1,0 +1,26 @@
+name: Probe miyoushe
+
+on: workflow_dispatch
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: curl vs node
+        run: |
+          set +e
+          U='https://bbs-api.miyoushe.com/post/wapi/getForumPostList?forum_id=28&gids=2&size=1'
+          echo "== curl =="
+          curl -s -o /tmp/out -w 'curl %{http_code} %{time_total}s\n' --max-time 15 -H "Referer: https://www.miyoushe.com/" -H "User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36" "$U"
+          echo "== node fetch =="
+          node --input-type=module -e "
+            const U='https://bbs-api.miyoushe.com/post/wapi/getForumPostList?forum_id=28&gids=2&size=1';
+            try {
+              const r = await fetch(U, { headers: { Referer: 'https://www.miyoushe.com/', 'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36' }, signal: AbortSignal.timeout(15000) });
+              const t = await r.text();
+              console.log('node', r.status, t.slice(0, 60));
+            } catch (e) { console.log('node ERR', e.message, '| cause:', e.cause?.message); }
+          "
