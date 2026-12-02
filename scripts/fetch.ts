@@ -99,7 +99,7 @@ async function main(): Promise<void> {
             ...a,
             name: a.name.replace(/\s+/g, ' ').trim().slice(0, 80),
           }));
-        const unique = dedupeActivities(
+        const fetched = dedupeActivities(
           clean.map((a) =>
             a.kind === 'version' && !a.end
               ? { ...a, end: shiftIso(a.start, VERSION_FALLBACK_HOURS) }
@@ -107,15 +107,22 @@ async function main(): Promise<void> {
           ),
         );
 
-        if (unique.length === 0 && old?.games[adapter.game]?.length) {
+        // 和旧数据合并：GitHub Actions 里偶尔有个别详情请求失败，
+        // 合并能保住之前抓到的活动，不会因为一次网络抖动就少几条。
+        const oldList = old?.games[adapter.game] ?? [];
+        const byId = new Map(oldList.map((a) => [a.id, a]));
+        for (const a of fetched) byId.set(a.id, a);
+        const unique = Array.from(byId.values()).filter((a) => isRecent(a, nowMs));
+
+        if (fetched.length === 0 && oldList.length) {
           // 解析结果为空，多半是页面结构变了；沿用旧数据并给出警告
-          games[adapter.game] = old.games[adapter.game];
+          games[adapter.game] = oldList;
           status[adapter.game] = {
             game: adapter.game,
             ok: false,
             fetchedAt: now,
             error: `解析结果为空（${Date.now() - started}ms），沿用旧数据`,
-            count: old.games[adapter.game].length,
+            count: oldList.length,
           };
           console.warn(`[warn] ${adapter.label}: 解析到 0 条，沿用旧数据`);
         } else {
@@ -126,7 +133,7 @@ async function main(): Promise<void> {
             fetchedAt: now,
             count: unique.length,
           };
-          console.log(`[ok]   ${adapter.label}: ${unique.length} 条活动`);
+          console.log(`[ok]   ${adapter.label}: 抓到 ${fetched.length} 条，合并后 ${unique.length} 条`);
         }
       } catch (err) {
         const cause =
