@@ -129,7 +129,9 @@ async function main(): Promise<void> {
           console.log(`[ok]   ${adapter.label}: ${unique.length} 条活动`);
         }
       } catch (err) {
-        const msg = err instanceof Error ? err.message : String(err);
+        const cause =
+          err instanceof Error && err.cause instanceof Error ? `（cause: ${err.cause.message}）` : '';
+        const msg = (err instanceof Error ? err.message : String(err)) + cause;
         const oldList = old?.games[adapter.game] ?? [];
         games[adapter.game] = oldList;
         status[adapter.game] = {
