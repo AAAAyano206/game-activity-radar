@@ -9,16 +9,17 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 24
-      - name: hoyolab forums
+      - name: hoyolab news
         run: |
           set +e
           UA='Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36'
           node --input-type=module -e "
             const H={Referer:'https://www.hoyolab.com/','x-rpc-language':'zh-cn','User-Agent':'$UA'};
-            const get=async(u)=>{try{const r=await fetch(u,{headers:H,signal:AbortSignal.timeout(15000)});const t=await r.text();return r.status+' '+t.slice(0,260);}catch(e){return 'ERR '+e.message+' '+(e.cause?.message||'');}};
-            for (const [fid,gid] of [[2,2],[6,6],[8,8],[28,2],[53,6],[58,8],[2,6]]) {
-              console.log('list', fid, gid, '=>', await get('https://bbs-api-os.hoyolab.com/community/post/wapi/getForumPostList?forum_id='+fid+'&gids='+gid+'&size=2&sort_type=2'));
-            }
-            console.log('recommend 2 =>', await get('https://bbs-api-os.hoyolab.com/community/post/wapi/getOfficialRecommendedPosts?gids=2&page_size=5'));
-            console.log('recommend 6 =>', await get('https://bbs-api-os.hoyolab.com/community/post/wapi/getOfficialRecommendedPosts?gids=6&page_size=5'));
+            const get=async(u)=>{try{const r=await fetch(u,{headers:H,signal:AbortSignal.timeout(15000)});const t=await r.text();return r.status+' '+t.slice(0,500);}catch(e){return 'ERR '+e.message+' '+(e.cause?.message||'');}};
+            for (const [u,label] of [
+              ['https://bbs-api-os.hoyolab.com/community/post/wapi/getNewsList?gids=2&type=1','H-new-ys-a'],
+              ['https://bbs-api-os.hoyolab.com/community/post/wapi/getNewsList?gids=6&type=1','H-new-hsr-a'],
+              ['https://bbs-api-os.hoyolab.com/community/post/wapi/getNewsList?gids=8&type=1','H-new-zzz-a'],
+              ['https://bbs-api-os.hoyolab.com/community/post/wapi/getNewsList?gids=2&type=3','H-new-ys-n'],
+            ]) console.log(label, '=>', await get(u));
           "
