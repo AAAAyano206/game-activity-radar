@@ -36,6 +36,14 @@ const API_BASE = 'https://bbs-api.miyoushe.com';
 const API_STATIC = 'https://bbs-api-static.miyoushe.com';
 const REFERER = 'https://www.miyoushe.com/';
 
+/**
+ * HoYoLAB（海外站）的公告接口。GitHub Actions 的出口访问国内 CDN 经常
+ * Connect Timeout，访问 HoYoLAB 却稳定；内容与米游社基本同步（同一条公告
+ * 的中文版），所以拿它当兜底。post_id 与米游社不通用，详情必须同源取。
+ */
+const LAB_API = 'https://bbs-api-os.hoyolab.com/community';
+const LAB_HEADERS = { Referer: 'https://www.hoyolab.com/', 'x-rpc-language': 'zh-cn' };
+
 /** 每款游戏对应的米游社版块与文章详情页路径 */
 const GAME_CONF: Record<'genshin' | 'hsr' | 'zzz', { forumId: number; path: string }> = {
   genshin: { forumId: 28, path: 'ys' },
@@ -76,6 +84,8 @@ interface RawPost {
   /** 发布时间（Unix 秒） */
   created_at?: number;
   f_forum_id?: number;
+  /** 帖子来自哪个站：米游社（国服）还是 HoYoLAB（海外站，GitHub Actions 里更稳） */
+  origin?: 'miyoushe' | 'hoyolab';
 }
 
 interface ForumListData {
@@ -382,8 +392,8 @@ function isNoiseTitle(subject: string): boolean {
   return TITLE_BAD.test(subject);
 }
 
-/** 拉取官方公告版块，按 last_id 翻页 */
-async function fetchForumPosts(gids: number, forumId: number): Promise<RawPost[]> {
+/** 拉取米游社官方公告版块，按 last_id 翻页 */
+async function fetchMiyoushePosts(gids: number, forumId: number): Promise<RawPost[]> {
   const posts = new Map<string, RawPost>();
   let lastId: string | undefined;
 
@@ -402,12 +412,54 @@ async function fetchForumPosts(gids: number, forumId: number): Promise<RawPost[]
 
     for (const item of res.data.list ?? []) {
       const p = item.post;
-      if (p) posts.set(String(p.post_id), p);
+      if (p) posts.set(String(p.post_id), { ...p, origin: 'miyoushe' as const });
     }
     lastId = res.data.last_id;
     if (!lastId || res.data.is_last) break;
   }
   return [...posts.values()];
+}
+
+/** 拉取 HoYoLAB 的官方公告（getNewsList type=1），同样按 last_id 翻页 */
+async function fetchLabPosts(gids: number): Promise<RawPost[]> {
+  const posts = new Map<string, RawPost>();
+  let lastId: string | undefined;
+
+  for (let page = 0; page < LIST_PAGES; page++) {
+    const url =
+      `${LAB_API}/post/wapi/getNewsList?gids=${gids}&type=1&page_size=20` +
+      (lastId ? `&last_id=${encodeURIComponent(lastId)}` : '');
+
+    const res = await fetchJson<ApiResp<ForumListData>>(url, {
+      headers: LAB_HEADERS,
+      timeoutMs: 20000,
+      retries: 3,
+    });
+    if (res.retcode !== 0 || !res.data) break;
+
+    for (const item of res.data.list ?? []) {
+      const p = item.post;
+      if (p) posts.set(String(p.post_id), { ...p, origin: 'hoyolab' as const });
+    }
+    lastId = res.data.last_id;
+    if (!lastId || res.data.is_last) break;
+  }
+  return [...posts.values()];
+}
+
+/**
+ * 公告列表：米游社优先（国服，含国服特供活动），米游社不可用时回退 HoYoLAB。
+ * GitHub Actions 里米游社经常整段 Connect Timeout，此时靠 HoYoLAB 保住数据。
+ */
+async function fetchForumPosts(gids: number, forumId: number): Promise<RawPost[]> {
+  try {
+    const posts = await fetchMiyoushePosts(gids, forumId);
+    if (posts.length > 0) return posts;
+  } catch (err) {
+    const msg = err instanceof Error ? err.message : String(err);
+    console.warn(`[miyoushe] gids=${gids} 米游社列表不可用（${msg}），改用 HoYoLAB`);
+  }
+  return fetchLabPosts(gids);
 }
 
 /** 官方推荐帖（实时性最好，用来兜住还没进版块列表的新公告） */
@@ -435,7 +487,10 @@ function sleep(ms: number): Promise<void> {
   return new Promise((resolve) => setTimeout(resolve, ms));
 }
 
-async function fetchPostDetail(postId: string): Promise<RawPost | null> {
+async function fetchPostDetail(
+  postId: string,
+  origin: 'miyoushe' | 'hoyolab' = 'miyoushe',
+): Promise<RawPost | null> {
   const task = async (): Promise<RawPost | null> => {
     for (let attempt = 0; attempt < 3; attempt++) {
       const wait = DETAIL_GAP_MS - (Date.now() - lastDetailAt);
@@ -443,11 +498,18 @@ async function fetchPostDetail(postId: string): Promise<RawPost | null> {
       lastDetailAt = Date.now();
 
       try {
-        const res = await fetchJson<ApiResp<PostFullData>>(
-          `${API_STATIC}/post/wapi/getPostFull?post_id=${postId}&read=1`,
-          { headers: { Referer: REFERER }, timeoutMs: 15000, retries: 1 },
-        );
-        if (res.retcode === 0 && res.data?.post?.post) return res.data.post.post;
+        const url =
+          origin === 'hoyolab'
+            ? `${LAB_API}/post/wapi/getPostFull?post_id=${postId}&read=1`
+            : `${API_STATIC}/post/wapi/getPostFull?post_id=${postId}&read=1`;
+        const res = await fetchJson<ApiResp<PostFullData>>(url, {
+          headers: origin === 'hoyolab' ? LAB_HEADERS : { Referer: REFERER },
+          timeoutMs: 15000,
+          retries: 1,
+        });
+        if (res.retcode === 0 && res.data?.post?.post) {
+          return { ...res.data.post.post, origin };
+        }
         if (res.retcode !== 1034) return null;
         // 1034 = 访问频率限制（HTTP 200），退避后再试
         await sleep(1000 * 2 ** attempt);
@@ -596,7 +658,7 @@ export async function fetchMiyousheGame({
 
   const details: RawPost[] = [];
   for (const p of candidates.slice(0, MAX_DETAIL_POSTS)) {
-    const detail = await fetchPostDetail(String(p.post_id));
+    const detail = await fetchPostDetail(String(p.post_id), p.origin ?? 'miyoushe');
     if (detail) details.push(detail);
   }
 
