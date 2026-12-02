@@ -1,286 +1,6 @@
 {
-  "generatedAt": "2026-12-02T05:21:33.749Z",
+  "generatedAt": "2026-12-02T05:22:17.331Z",
   "games": {
-    "genshin": [
-      {
-        "id": "genshin:79322732",
-        "game": "genshin",
-        "name": "「坏灭肇始之时」7.2版本更新说明",
-        "kind": "version",
-        "start": "2026-11-04T06:00:00+08:00",
-        "end": "2026-11-04T11:00:00+08:00",
-        "reward": "完成任务获得：「基捷鸡」、「鱼子酱布林饼」、「雪色夜曲」。 ○「至冬」NPC「莎别夏」：「酸辣杂拌汤」。 2. 新增特色料理： ○米提亚特色料理：「『能量补充餐』」。 ○瓦列里特色料理：「『应急防御墙』」。 3. 新增「至冬·冰与苍星的圣都",
-        "source": "https://www.miyoushe.com/ys/article/79322732",
-        "rawTitle": "「坏灭肇始之时」7.2版本更新说明"
-      },
-      {
-        "id": "genshin:79287288",
-        "game": "genshin",
-        "name": "「灵圣纪行」活动说明",
-        "kind": "event",
-        "start": "2026-11-04T06:00:00+08:00",
-        "end": "2026-12-14T03:59:00+08:00",
-        "source": "https://www.miyoushe.com/ys/article/79287288",
-        "rawTitle": "「灵圣纪行」活动说明"
-      },
-      {
-        "id": "genshin:79312623",
-        "game": "genshin",
-        "name": "7.2版本活动祈愿预告第一期",
-        "kind": "banner",
-        "start": "2026-11-04T06:00:00+08:00",
-        "end": "2026-11-24T17:59:00+08:00",
-        "source": "https://www.miyoushe.com/ys/article/79312623",
-        "rawTitle": "7.2版本活动祈愿预告第一期"
-      },
-      {
-        "id": "genshin:79448861",
-        "game": "genshin",
-        "name": "「幽境危战」活动：紊乱地脉挑战",
-        "kind": "event",
-        "start": "2026-11-11T10:00:00+08:00",
-        "end": "2026-12-15T03:59:00+08:00",
-        "source": "https://www.miyoushe.com/ys/article/79448861",
-        "rawTitle": "「幽境危战」活动：紊乱地脉挑战"
-      },
-      {
-        "id": "genshin:79640409",
-        "game": "genshin",
-        "name": "「压力方块粉碎计划」活动：挖掘挑战",
-        "kind": "event",
-        "start": "2026-11-20T10:00:00+08:00",
-        "end": "2026-11-30T03:59:00+08:00",
-        "source": "https://www.miyoushe.com/ys/article/79640409",
-        "rawTitle": "「压力方块粉碎计划」活动：挖掘挑战"
-      },
-      {
-        "id": "genshin:79735862",
-        "game": "genshin",
-        "name": "7.2版本活动祈愿预告第二期",
-        "kind": "banner",
-        "start": "2026-11-24T18:00:00+08:00",
-        "end": "2026-12-15T14:59:00+08:00",
-        "source": "https://www.miyoushe.com/ys/article/79735862",
-        "rawTitle": "7.2版本活动祈愿预告第二期"
-      },
-      {
-        "id": "genshin:79766514",
-        "game": "genshin",
-        "name": "「厉影定格录」活动：留影挑战",
-        "kind": "event",
-        "start": "2026-11-27T10:00:00+08:00",
-        "end": "2026-12-07T03:59:00+08:00",
-        "source": "https://www.miyoushe.com/ys/article/79766514",
-        "rawTitle": "「厉影定格录」活动：留影挑战"
-      },
-      {
-        "id": "genshin:79798779",
-        "game": "genshin",
-        "name": "「奇域拾光季」——《原神》网页活动上线！",
-        "kind": "event",
-        "start": "2026-11-27T12:00:00+08:00",
-        "end": "2026-12-08T03:59:00+08:00",
-        "source": "https://www.miyoushe.com/ys/article/79798779",
-        "rawTitle": "「奇域拾光季」——《原神》网页活动上线！"
-      },
-      {
-        "id": "genshin:79836279",
-        "game": "genshin",
-        "name": "「游赏耀星·漫兴」参与获得缤纷惊喜礼盒代币「奇丽凝晶」",
-        "kind": "event",
-        "start": "2026-11-30T10:00:00+08:00",
-        "end": "2026-12-14T03:59:00+08:00",
-        "source": "https://www.miyoushe.com/ys/article/79836279",
-        "rawTitle": "「游赏耀星·漫兴」参与获得缤纷惊喜礼盒代币「奇丽凝晶」"
-      }
-    ],
-    "hsr": [
-      {
-        "id": "hsr:79191334",
-        "game": "hsr",
-        "name": "「花藏繁生」活动：拟造花萼限时双倍掉落",
-        "kind": "event",
-        "start": "2026-10-30T04:00:00+08:00",
-        "end": "2026-11-11T03:59:00+08:00",
-        "source": "https://www.miyoushe.com/sr/article/79191334",
-        "rawTitle": "「花藏繁生」活动：拟造花萼限时双倍掉落"
-      },
-      {
-        "id": "hsr:79450189",
-        "game": "hsr",
-        "name": "「奇库寻遗」：参与活动获取+15五星遗器！",
-        "kind": "event",
-        "start": "2026-11-11T06:00:00+08:00",
-        "end": "2026-12-23T03:59:00+08:00",
-        "reward": "活动奖励 ▌活动说明 ● 通过「奇库寻遗」活动，最多可获取6件不同部位、初始副属性为4条的+15五星遗器。 ● 活动期间，可通过完成一系列任务获得道具「权限卡」。 ● 消耗「权限卡」开箱获取遗器前，开拓者可设置一位角色，系统将会推荐适合该角",
-        "source": "https://www.miyoushe.com/sr/article/79450189",
-        "rawTitle": "「奇库寻遗」：参与活动获取+15五星遗器！"
-      },
-      {
-        "id": "hsr:79401975",
-        "game": "hsr",
-        "name": "4.7版本「无名勋礼」更新",
-        "kind": "event",
-        "start": "2026-11-11T06:00:00+08:00",
-        "end": "2026-12-21T03:59:00+08:00",
-        "source": "https://www.miyoushe.com/sr/article/79401975",
-        "rawTitle": "4.7版本「无名勋礼」更新"
-      },
-      {
-        "id": "hsr:79482327",
-        "game": "hsr",
-        "name": "4.7版本「此刻，将群星付之一笑」版本更新说明",
-        "kind": "version",
-        "start": "2026-11-11T06:00:00+08:00",
-        "end": "2026-12-23T06:00:00+08:00",
-        "source": "https://www.miyoushe.com/sr/article/79482327",
-        "rawTitle": "4.7版本「此刻，将群星付之一笑」版本更新说明"
-      },
-      {
-        "id": "hsr:79466344:2",
-        "game": "hsr",
-        "name": "4.7版本活动跃迁（其一）",
-        "kind": "banner",
-        "start": "2026-11-11T06:00:00+08:00",
-        "end": "2026-12-02T11:59:00+08:00",
-        "source": "https://www.miyoushe.com/sr/article/79466344",
-        "rawTitle": "4.7版本活动跃迁（其一）"
-      },
-      {
-        "id": "hsr:79519029",
-        "game": "hsr",
-        "name": "听歌领80星琼！歌曲「无中生有」音乐活动正式上线",
-        "kind": "event",
-        "start": "2026-11-12T12:00:00+08:00",
-        "end": "2026-11-29T23:59:00+08:00",
-        "reward": "活动奖励 星琼*80（限量300万份，先到先得） （QQ音乐×酷狗音乐各40星琼） ▌温馨提示 ●开拓者需完成开拓任务「湛蓝星」-「宇宙安宁片刻」后开启【邮件】功能，方可激活道具礼包，且每个UID限领1次； ●兑换码有效期截止至2026年1",
-        "source": "https://www.miyoushe.com/sr/article/79519029",
-        "rawTitle": "听歌领80星琼！歌曲「无中生有」音乐活动正式上线"
-      },
-      {
-        "id": "hsr:79712872",
-        "game": "hsr",
-        "name": "「位面分裂」活动：位面饰品限时双倍掉落",
-        "kind": "event",
-        "start": "2026-11-23T04:00:00+08:00",
-        "end": "2026-12-07T03:59:00+08:00",
-        "source": "https://www.miyoushe.com/sr/article/79712872",
-        "rawTitle": "「位面分裂」活动：位面饰品限时双倍掉落"
-      },
-      {
-        "id": "hsr:79878794:2",
-        "game": "hsr",
-        "name": "4.7版本活动跃迁（其二）",
-        "kind": "banner",
-        "start": "2026-12-02T12:00:00+08:00",
-        "end": "2026-12-22T15:00:00+08:00",
-        "source": "https://www.miyoushe.com/sr/article/79878794",
-        "rawTitle": "4.7版本活动跃迁（其二）"
-      }
-    ],
-    "zzz": [
-      {
-        "id": "zzz:79450962",
-        "game": "zzz",
-        "name": "「『嗯呢』从天降」活动说明",
-        "kind": "event",
-        "start": "2026-11-11T10:00:00+08:00",
-        "end": "2026-12-01T03:59:00+08:00",
-        "source": "https://www.miyoushe.com/zzz/article/79450962",
-        "rawTitle": "「『嗯呢』从天降」活动说明"
-      },
-      {
-        "id": "zzz:79450779",
-        "game": "zzz",
-        "name": "「跛脚乌鸦奇踪记」活动说明",
-        "kind": "event",
-        "start": "2026-11-11T10:00:00+08:00",
-        "end": "2026-11-30T03:59:00+08:00",
-        "source": "https://www.miyoushe.com/zzz/article/79450779",
-        "rawTitle": "「跛脚乌鸦奇踪记」活动说明"
-      },
-      {
-        "id": "zzz:79539085",
-        "game": "zzz",
-        "name": "「修复吧！漂流画集」活动说明",
-        "kind": "event",
-        "start": "2026-11-16T10:00:00+08:00",
-        "end": "2026-11-30T03:59:00+08:00",
-        "source": "https://www.miyoushe.com/zzz/article/79539085",
-        "rawTitle": "「修复吧！漂流画集」活动说明"
-      },
-      {
-        "id": "zzz:79731485",
-        "game": "zzz",
-        "name": "「数据悬赏-实战模拟」活动说明",
-        "kind": "event",
-        "start": "2026-11-25T04:00:00+08:00",
-        "end": "2026-11-30T03:59:00+08:00",
-        "source": "https://www.miyoushe.com/zzz/article/79731485",
-        "rawTitle": "「数据悬赏-实战模拟」活动说明"
-      },
-      {
-        "id": "zzz:79880298",
-        "game": "zzz",
-        "name": "新歌活动丨《绝区零》音乐平台活动现已开启",
-        "kind": "event",
-        "start": "2026-12-01T12:00:00+08:00",
-        "end": "2026-12-14T23:59:00+08:00",
-        "reward": "活动奖励 QQ音乐：20菲林礼包（限量10万份，先到先得） 酷狗音乐：20菲林礼包（限量10万份，先到先得） ▼ 温馨提示 绳匠的邮箱和兑换码功能会在序章【生意×诡异×道义】期间解锁，且绳网等级 ≥ 5级，方可激活道具礼包，且每个UID限领",
-        "source": "https://www.miyoushe.com/zzz/article/79880298",
-        "rawTitle": "新歌活动丨《绝区零》音乐平台活动现已开启"
-      },
-      {
-        "id": "zzz:79887210",
-        "game": "zzz",
-        "name": "「全新放送」活动说明",
-        "kind": "event",
-        "start": "2026-12-02T06:00:00+08:00",
-        "end": "2027-01-12T03:59:00+08:00",
-        "source": "https://www.miyoushe.com/zzz/article/79887210",
-        "rawTitle": "「全新放送」活动说明"
-      },
-      {
-        "id": "zzz:79887994",
-        "game": "zzz",
-        "name": "「潜能预演·惊雷飞羽」活动说明",
-        "kind": "event",
-        "start": "2026-12-02T06:00:00+08:00",
-        "end": "2027-01-13T05:59:00+08:00",
-        "source": "https://www.miyoushe.com/zzz/article/79887994",
-        "rawTitle": "「潜能预演·惊雷飞羽」活动说明"
-      },
-      {
-        "id": "zzz:79886909",
-        "game": "zzz",
-        "name": "「特别访客」活动说明",
-        "kind": "event",
-        "start": "2026-12-02T06:00:00+08:00",
-        "end": "2027-02-24T05:59:00+08:00",
-        "source": "https://www.miyoushe.com/zzz/article/79886909",
-        "rawTitle": "「特别访客」活动说明"
-      },
-      {
-        "id": "zzz:79904838",
-        "game": "zzz",
-        "name": "3.4版本「长日终尽」更新公告",
-        "kind": "version",
-        "start": "2026-12-02T06:00:00+08:00",
-        "end": "2027-01-13T06:00:00+08:00",
-        "source": "https://www.miyoushe.com/zzz/article/79904838",
-        "rawTitle": "3.4版本「长日终尽」更新公告"
-      },
-      {
-        "id": "zzz:79855979",
-        "game": "zzz",
-        "name": "3.4版本限时频段",
-        "kind": "banner",
-        "start": "2026-12-02T06:00:00+08:00",
-        "end": "2027-01-12T14:59:00+08:00",
-        "source": "https://www.miyoushe.com/zzz/article/79855979",
-        "rawTitle": "3.4版本限时频段"
-      }
-    ],
     "arknights": [
       {
         "id": "arknights:4916",
@@ -584,46 +304,325 @@
         "source": "https://mc.kurogames.com/main/news/detail/5779",
         "rawTitle": "「旧梦凋零的百合」3.8版本内容说明"
       }
+    ],
+    "zzz": [
+      {
+        "id": "zzz:79450962",
+        "game": "zzz",
+        "name": "「『嗯呢』从天降」活动说明",
+        "kind": "event",
+        "start": "2026-11-11T10:00:00+08:00",
+        "end": "2026-12-01T03:59:00+08:00",
+        "source": "https://www.miyoushe.com/zzz/article/79450962",
+        "rawTitle": "「『嗯呢』从天降」活动说明"
+      },
+      {
+        "id": "zzz:79450779",
+        "game": "zzz",
+        "name": "「跛脚乌鸦奇踪记」活动说明",
+        "kind": "event",
+        "start": "2026-11-11T10:00:00+08:00",
+        "end": "2026-11-30T03:59:00+08:00",
+        "source": "https://www.miyoushe.com/zzz/article/79450779",
+        "rawTitle": "「跛脚乌鸦奇踪记」活动说明"
+      },
+      {
+        "id": "zzz:79539085",
+        "game": "zzz",
+        "name": "「修复吧！漂流画集」活动说明",
+        "kind": "event",
+        "start": "2026-11-16T10:00:00+08:00",
+        "end": "2026-11-30T03:59:00+08:00",
+        "source": "https://www.miyoushe.com/zzz/article/79539085",
+        "rawTitle": "「修复吧！漂流画集」活动说明"
+      },
+      {
+        "id": "zzz:79731485",
+        "game": "zzz",
+        "name": "「数据悬赏-实战模拟」活动说明",
+        "kind": "event",
+        "start": "2026-11-25T04:00:00+08:00",
+        "end": "2026-11-30T03:59:00+08:00",
+        "source": "https://www.miyoushe.com/zzz/article/79731485",
+        "rawTitle": "「数据悬赏-实战模拟」活动说明"
+      },
+      {
+        "id": "zzz:79880298",
+        "game": "zzz",
+        "name": "新歌活动丨《绝区零》音乐平台活动现已开启",
+        "kind": "event",
+        "start": "2026-12-01T12:00:00+08:00",
+        "end": "2026-12-14T23:59:00+08:00",
+        "reward": "活动奖励 QQ音乐：20菲林礼包（限量10万份，先到先得） 酷狗音乐：20菲林礼包（限量10万份，先到先得） ▼ 温馨提示 绳匠的邮箱和兑换码功能会在序章【生意×诡异×道义】期间解锁，且绳网等级 ≥ 5级，方可激活道具礼包，且每个UID限领",
+        "source": "https://www.miyoushe.com/zzz/article/79880298",
+        "rawTitle": "新歌活动丨《绝区零》音乐平台活动现已开启"
+      },
+      {
+        "id": "zzz:79887210",
+        "game": "zzz",
+        "name": "「全新放送」活动说明",
+        "kind": "event",
+        "start": "2026-12-02T06:00:00+08:00",
+        "end": "2027-01-12T03:59:00+08:00",
+        "source": "https://www.miyoushe.com/zzz/article/79887210",
+        "rawTitle": "「全新放送」活动说明"
+      },
+      {
+        "id": "zzz:79887994",
+        "game": "zzz",
+        "name": "「潜能预演·惊雷飞羽」活动说明",
+        "kind": "event",
+        "start": "2026-12-02T06:00:00+08:00",
+        "end": "2027-01-13T05:59:00+08:00",
+        "source": "https://www.miyoushe.com/zzz/article/79887994",
+        "rawTitle": "「潜能预演·惊雷飞羽」活动说明"
+      },
+      {
+        "id": "zzz:79886909",
+        "game": "zzz",
+        "name": "「特别访客」活动说明",
+        "kind": "event",
+        "start": "2026-12-02T06:00:00+08:00",
+        "end": "2027-02-24T05:59:00+08:00",
+        "source": "https://www.miyoushe.com/zzz/article/79886909",
+        "rawTitle": "「特别访客」活动说明"
+      },
+      {
+        "id": "zzz:79904838",
+        "game": "zzz",
+        "name": "3.4版本「长日终尽」更新公告",
+        "kind": "version",
+        "start": "2026-12-02T06:00:00+08:00",
+        "end": "2027-01-13T06:00:00+08:00",
+        "source": "https://www.miyoushe.com/zzz/article/79904838",
+        "rawTitle": "3.4版本「长日终尽」更新公告"
+      },
+      {
+        "id": "zzz:79855979",
+        "game": "zzz",
+        "name": "3.4版本限时频段",
+        "kind": "banner",
+        "start": "2026-12-02T06:00:00+08:00",
+        "end": "2027-01-12T14:59:00+08:00",
+        "source": "https://www.miyoushe.com/zzz/article/79855979",
+        "rawTitle": "3.4版本限时频段"
+      }
+    ],
+    "genshin": [
+      {
+        "id": "genshin:79322732",
+        "game": "genshin",
+        "name": "「坏灭肇始之时」7.2版本更新说明",
+        "kind": "version",
+        "start": "2026-11-04T06:00:00+08:00",
+        "end": "2026-11-04T11:00:00+08:00",
+        "reward": "完成任务获得：「基捷鸡」、「鱼子酱布林饼」、「雪色夜曲」。 ○「至冬」NPC「莎别夏」：「酸辣杂拌汤」。 2. 新增特色料理： ○米提亚特色料理：「『能量补充餐』」。 ○瓦列里特色料理：「『应急防御墙』」。 3. 新增「至冬·冰与苍星的圣都",
+        "source": "https://www.miyoushe.com/ys/article/79322732",
+        "rawTitle": "「坏灭肇始之时」7.2版本更新说明"
+      },
+      {
+        "id": "genshin:79287288",
+        "game": "genshin",
+        "name": "「灵圣纪行」活动说明",
+        "kind": "event",
+        "start": "2026-11-04T06:00:00+08:00",
+        "end": "2026-12-14T03:59:00+08:00",
+        "source": "https://www.miyoushe.com/ys/article/79287288",
+        "rawTitle": "「灵圣纪行」活动说明"
+      },
+      {
+        "id": "genshin:79312623",
+        "game": "genshin",
+        "name": "7.2版本活动祈愿预告第一期",
+        "kind": "banner",
+        "start": "2026-11-04T06:00:00+08:00",
+        "end": "2026-11-24T17:59:00+08:00",
+        "source": "https://www.miyoushe.com/ys/article/79312623",
+        "rawTitle": "7.2版本活动祈愿预告第一期"
+      },
+      {
+        "id": "genshin:79448861",
+        "game": "genshin",
+        "name": "「幽境危战」活动：紊乱地脉挑战",
+        "kind": "event",
+        "start": "2026-11-11T10:00:00+08:00",
+        "end": "2026-12-15T03:59:00+08:00",
+        "source": "https://www.miyoushe.com/ys/article/79448861",
+        "rawTitle": "「幽境危战」活动：紊乱地脉挑战"
+      },
+      {
+        "id": "genshin:79640409",
+        "game": "genshin",
+        "name": "「压力方块粉碎计划」活动：挖掘挑战",
+        "kind": "event",
+        "start": "2026-11-20T10:00:00+08:00",
+        "end": "2026-11-30T03:59:00+08:00",
+        "source": "https://www.miyoushe.com/ys/article/79640409",
+        "rawTitle": "「压力方块粉碎计划」活动：挖掘挑战"
+      },
+      {
+        "id": "genshin:79735862",
+        "game": "genshin",
+        "name": "7.2版本活动祈愿预告第二期",
+        "kind": "banner",
+        "start": "2026-11-24T18:00:00+08:00",
+        "end": "2026-12-15T14:59:00+08:00",
+        "source": "https://www.miyoushe.com/ys/article/79735862",
+        "rawTitle": "7.2版本活动祈愿预告第二期"
+      },
+      {
+        "id": "genshin:79766514",
+        "game": "genshin",
+        "name": "「厉影定格录」活动：留影挑战",
+        "kind": "event",
+        "start": "2026-11-27T10:00:00+08:00",
+        "end": "2026-12-07T03:59:00+08:00",
+        "source": "https://www.miyoushe.com/ys/article/79766514",
+        "rawTitle": "「厉影定格录」活动：留影挑战"
+      },
+      {
+        "id": "genshin:79798779",
+        "game": "genshin",
+        "name": "「奇域拾光季」——《原神》网页活动上线！",
+        "kind": "event",
+        "start": "2026-11-27T12:00:00+08:00",
+        "end": "2026-12-08T03:59:00+08:00",
+        "source": "https://www.miyoushe.com/ys/article/79798779",
+        "rawTitle": "「奇域拾光季」——《原神》网页活动上线！"
+      },
+      {
+        "id": "genshin:79836279",
+        "game": "genshin",
+        "name": "「游赏耀星·漫兴」参与获得缤纷惊喜礼盒代币「奇丽凝晶」",
+        "kind": "event",
+        "start": "2026-11-30T10:00:00+08:00",
+        "end": "2026-12-14T03:59:00+08:00",
+        "source": "https://www.miyoushe.com/ys/article/79836279",
+        "rawTitle": "「游赏耀星·漫兴」参与获得缤纷惊喜礼盒代币「奇丽凝晶」"
+      }
+    ],
+    "hsr": [
+      {
+        "id": "hsr:79191334",
+        "game": "hsr",
+        "name": "「花藏繁生」活动：拟造花萼限时双倍掉落",
+        "kind": "event",
+        "start": "2026-10-30T04:00:00+08:00",
+        "end": "2026-11-11T03:59:00+08:00",
+        "source": "https://www.miyoushe.com/sr/article/79191334",
+        "rawTitle": "「花藏繁生」活动：拟造花萼限时双倍掉落"
+      },
+      {
+        "id": "hsr:79450189",
+        "game": "hsr",
+        "name": "「奇库寻遗」：参与活动获取+15五星遗器！",
+        "kind": "event",
+        "start": "2026-11-11T06:00:00+08:00",
+        "end": "2026-12-23T03:59:00+08:00",
+        "reward": "活动奖励 ▌活动说明 ● 通过「奇库寻遗」活动，最多可获取6件不同部位、初始副属性为4条的+15五星遗器。 ● 活动期间，可通过完成一系列任务获得道具「权限卡」。 ● 消耗「权限卡」开箱获取遗器前，开拓者可设置一位角色，系统将会推荐适合该角",
+        "source": "https://www.miyoushe.com/sr/article/79450189",
+        "rawTitle": "「奇库寻遗」：参与活动获取+15五星遗器！"
+      },
+      {
+        "id": "hsr:79401975",
+        "game": "hsr",
+        "name": "4.7版本「无名勋礼」更新",
+        "kind": "event",
+        "start": "2026-11-11T06:00:00+08:00",
+        "end": "2026-12-21T03:59:00+08:00",
+        "source": "https://www.miyoushe.com/sr/article/79401975",
+        "rawTitle": "4.7版本「无名勋礼」更新"
+      },
+      {
+        "id": "hsr:79482327",
+        "game": "hsr",
+        "name": "4.7版本「此刻，将群星付之一笑」版本更新说明",
+        "kind": "version",
+        "start": "2026-11-11T06:00:00+08:00",
+        "end": "2026-12-23T06:00:00+08:00",
+        "source": "https://www.miyoushe.com/sr/article/79482327",
+        "rawTitle": "4.7版本「此刻，将群星付之一笑」版本更新说明"
+      },
+      {
+        "id": "hsr:79466344:2",
+        "game": "hsr",
+        "name": "4.7版本活动跃迁（其一）",
+        "kind": "banner",
+        "start": "2026-11-11T06:00:00+08:00",
+        "end": "2026-12-02T11:59:00+08:00",
+        "source": "https://www.miyoushe.com/sr/article/79466344",
+        "rawTitle": "4.7版本活动跃迁（其一）"
+      },
+      {
+        "id": "hsr:79519029",
+        "game": "hsr",
+        "name": "听歌领80星琼！歌曲「无中生有」音乐活动正式上线",
+        "kind": "event",
+        "start": "2026-11-12T12:00:00+08:00",
+        "end": "2026-11-29T23:59:00+08:00",
+        "reward": "活动奖励 星琼*80（限量300万份，先到先得） （QQ音乐×酷狗音乐各40星琼） ▌温馨提示 ●开拓者需完成开拓任务「湛蓝星」-「宇宙安宁片刻」后开启【邮件】功能，方可激活道具礼包，且每个UID限领1次； ●兑换码有效期截止至2026年1",
+        "source": "https://www.miyoushe.com/sr/article/79519029",
+        "rawTitle": "听歌领80星琼！歌曲「无中生有」音乐活动正式上线"
+      },
+      {
+        "id": "hsr:79712872",
+        "game": "hsr",
+        "name": "「位面分裂」活动：位面饰品限时双倍掉落",
+        "kind": "event",
+        "start": "2026-11-23T04:00:00+08:00",
+        "end": "2026-12-07T03:59:00+08:00",
+        "source": "https://www.miyoushe.com/sr/article/79712872",
+        "rawTitle": "「位面分裂」活动：位面饰品限时双倍掉落"
+      },
+      {
+        "id": "hsr:79878794:2",
+        "game": "hsr",
+        "name": "4.7版本活动跃迁（其二）",
+        "kind": "banner",
+        "start": "2026-12-02T12:00:00+08:00",
+        "end": "2026-12-22T15:00:00+08:00",
+        "source": "https://www.miyoushe.com/sr/article/79878794",
+        "rawTitle": "4.7版本活动跃迁（其二）"
+      }
     ]
   },
   "status": {
-    "genshin": {
-      "game": "genshin",
-      "ok": true,
-      "fetchedAt": "2026-12-02T05:21:33.749Z",
-      "count": 9
-    },
-    "hsr": {
-      "game": "hsr",
-      "ok": false,
-      "fetchedAt": "2026-12-02T05:11:13.221Z",
-      "error": "fetch failed（cause: Connect Timeout Error (attempted addresses: 124.14.23.15:443, 124.14.23.18:443, 124.14.23.17:443, 124.14.23.22:443, 124.14.23.20:443, 124.14.23.19:443, 124.14.23.21:443, 124.14.23.16:443, timeout: 10000ms)）",
-      "count": 9
-    },
-    "zzz": {
-      "game": "zzz",
-      "ok": false,
-      "fetchedAt": "2026-12-02T05:11:13.221Z",
-      "error": "fetch failed（cause: Connect Timeout Error (attempted addresses: 124.14.23.22:443, 124.14.23.21:443, 124.14.23.15:443, 124.14.23.18:443, 124.14.23.17:443, 124.14.23.19:443, 124.14.23.20:443, 124.14.23.16:443, timeout: 10000ms)）",
-      "count": 10
-    },
     "arknights": {
       "game": "arknights",
       "ok": true,
-      "fetchedAt": "2026-12-02T05:11:13.221Z",
+      "fetchedAt": "2026-12-02T05:22:17.331Z",
       "count": 6
     },
     "endfield": {
       "game": "endfield",
       "ok": true,
-      "fetchedAt": "2026-12-02T05:11:13.221Z",
+      "fetchedAt": "2026-12-02T05:22:17.331Z",
       "count": 8
     },
     "wuwa": {
       "game": "wuwa",
-      "ok": true,
-      "fetchedAt": "2026-12-02T05:11:13.221Z",
+      "ok": false,
+      "fetchedAt": "2026-12-02T05:22:17.331Z",
+      "error": "fetch failed（cause: Connect Timeout Error (attempted addresses: 59.108.140.6:443, 59.108.140.8:443, 59.108.140.11:443, 59.108.140.12:443, 59.108.140.10:443, 59.108.140.7:443, 59.108.140.13:443, 59.108.140.9:443, timeout: 10000ms)）",
       "count": 15
+    },
+    "zzz": {
+      "game": "zzz",
+      "ok": true,
+      "fetchedAt": "2026-12-02T05:22:17.331Z",
+      "count": 10
+    },
+    "genshin": {
+      "game": "genshin",
+      "ok": true,
+      "fetchedAt": "2026-12-02T05:22:17.331Z",
+      "count": 9
+    },
+    "hsr": {
+      "game": "hsr",
+      "ok": true,
+      "fetchedAt": "2026-12-02T05:22:17.331Z",
+      "count": 8
     }
   }
 }
