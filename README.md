@@ -38,20 +38,23 @@ npm run preview
 
 | 游戏 | 来源 | 方式 |
 |------|------|------|
-| 原神 | [米游社](https://www.miyoushe.com/ys/) | 官方公告接口（gids=2），帖子正文解析活动时间 |
-| 崩坏：星穹铁道 | [米游社](https://www.miyoushe.com/sr/) | 官方公告接口（gids=6） |
-| 绝区零 | [米游社](https://www.miyoushe.com/zzz/) | 官方公告接口（gids=8） |
+| 原神 | 米游社（[国服](https://www.miyoushe.com/ys/) / [HoYoLAB](https://www.hoyolab.com/)） | 官方公告接口（gids=2），帖子正文解析活动时间 |
+| 崩坏：星穹铁道 | 米游社 / HoYoLAB | 官方公告接口（gids=6） |
+| 绝区零 | 米游社 / HoYoLAB | 官方公告接口（gids=8） |
 | 明日方舟 | [官网](https://ak.hypergryph.com/news) | Next.js 内嵌初始数据 + 详情页解析 |
 | 明日方舟：终末地 | [官网](https://endfield.hypergryph.com/news) | 官方 bulletin JSON 接口 |
 | 鸣潮 | [官网](https://mc.kurogame.com/news) | CDN 静态 JSON（ArticleMenu + 文章详情） |
 
 > 数据仅供参考，一切以游戏内公告为准。某个源解析失败时会沿用上一次成功的数据，并在页面上标 `!`。
+>
+> 米游社在 GitHub Actions 的海外 runner 上偶尔整段连接超时，此时会自动回退到 HoYoLAB 的 `getNewsList` 公告接口（海外站，内容与国服基本同步）；鸣潮官网 CDN 同样偶尔连不上，失败时沿用旧数据。
 
 ## 已知限制
 
 - 米游社三款游戏（原神 / 崩铁 / 绝区零）的公告正文格式五花八门，解析按「整体活动时间 > 活动时间 > 活动期间」的优先级猜；个别活动可能漏抓或起止时间偏几天，点活动条可以打开原公告核对。
 - 卡池（banner）时间只有米游社、明日方舟的公告里带；鸣潮官网不公开卡池时间，所以鸣潮泳道里基本只有活动。
 - 版本更新公告若只写了更新开始时间、没写维护结束时间，按 5 小时估算。
+- 鸣潮官网 CDN 对海外访问不稳定（GitHub Actions 偶发 `Connect Timeout`），失败那轮会显示上一次抓到的数据，页面上标 `!`。
 
 ## 技术栈
 
