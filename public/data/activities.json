@@ -1,158 +1,6 @@
 {
-  "generatedAt": "2026-12-02T05:22:17.331Z",
+  "generatedAt": "2026-12-03T06:04:19.308Z",
   "games": {
-    "arknights": [
-      {
-        "id": "arknights:4916",
-        "game": "arknights",
-        "name": "[限定寻访·庆典]【将雪投火】限时寻访即将开启",
-        "kind": "banner",
-        "start": "2026-11-01T12:00:00+08:00",
-        "end": "2026-11-15T03:59:00+08:00",
-        "guide": "活动期间【限定寻访·庆典】-【将雪投火】寻访开启，该寻访中以下干员出现率上升",
-        "source": "https://ak.hypergryph.com/news/4916",
-        "rawTitle": "[限定寻访·庆典]【将雪投火】限时寻访即将开启"
-      },
-      {
-        "id": "arknights:0787",
-        "game": "arknights",
-        "name": "2026感谢庆典即将开启",
-        "kind": "event",
-        "start": "2026-11-01T12:00:00+08:00",
-        "end": "2026-11-22T03:59:00+08:00",
-        "reward": "乌萨斯汇编集（使用后随机获得指定养成素材）、高级养成素材、龙门币、作战记录等",
-        "guide": "活动期间将开放「时间啊，向前！」活动关卡，玩家可通过活动关卡作战、战时新闻委员会、活动任务及活动商店兑换获取相关活动奖励",
-        "source": "https://ak.hypergryph.com/news/0787",
-        "rawTitle": "[活动预告]2026感谢庆典即将开启"
-      },
-      {
-        "id": "arknights:2808",
-        "game": "arknights",
-        "name": "SideStory「雪山降临1101」复刻即将开启",
-        "kind": "event",
-        "start": "2026-11-22T04:00:00+08:00",
-        "end": "2026-12-06T03:59:00+08:00",
-        "reward": "应急救援包（使用后随机获得指定养成素材）、高级养成素材、龙门币、作战记录等",
-        "guide": "活动期间将开放「雪山降临1101」活动关卡，玩家可通过活动关卡作战、喀兰贸易技术研发部、活动任务及活动商店兑换获取相关活动奖励",
-        "source": "https://ak.hypergryph.com/news/2808",
-        "rawTitle": "[活动预告]SideStory「雪山降临1101」复刻即将开启"
-      },
-      {
-        "id": "arknights:6239",
-        "game": "arknights",
-        "name": "12月02日06:00版本更新停机维护公告",
-        "kind": "version",
-        "start": "2026-12-02T06:00:00+08:00",
-        "end": "2026-12-02T12:00:00+08:00",
-        "source": "https://ak.hypergryph.com/news/6239",
-        "rawTitle": "[明日方舟]12月02日06:00版本更新停机维护公告"
-      },
-      {
-        "id": "arknights:8560",
-        "game": "arknights",
-        "name": "「星星不愿入睡」创作征集活动开启",
-        "kind": "event",
-        "start": "2026-12-02T12:00:00+08:00",
-        "end": "2027-01-04T23:59:00+08:00",
-        "source": "https://ak.hypergryph.com/news/8560",
-        "rawTitle": "「星星不愿入睡」创作征集活动开启"
-      },
-      {
-        "id": "arknights:4913",
-        "game": "arknights",
-        "name": "SideStory「星星不愿入睡」限时活动即将开启",
-        "kind": "event",
-        "start": "2026-12-02T12:00:00+08:00",
-        "end": "2026-12-23T03:59:00+08:00",
-        "reward": "活动干员【★★★★★：初旬】、【梦途休憩小屋】家具（部分）、模组养成材料、「小仙女的赠礼」等",
-        "guide": "活动期间将开放「星星不愿入睡」活动关卡，玩家可通过活动关卡作战、完成相关活动任务以及活动商店获取相关活动奖励",
-        "source": "https://ak.hypergryph.com/news/4913",
-        "rawTitle": "[活动预告]SideStory「星星不愿入睡」限时活动即将开启"
-      }
-    ],
-    "endfield": [
-      {
-        "id": "endfield:8548",
-        "game": "endfield",
-        "name": "「万物更新」特许寻访",
-        "kind": "banner",
-        "start": "2026-10-15T12:00:00+08:00",
-        "end": "2026-11-05T11:59:00+08:00",
-        "source": "https://endfield.hypergryph.com/news/8548",
-        "rawTitle": "「万物更新」特许寻访说明"
-      },
-      {
-        "id": "endfield:3893",
-        "game": "endfield",
-        "name": "「祖泉的新流」重构寻访1与「细枝申领」重构申领1开放",
-        "kind": "banner",
-        "start": "2026-10-29T12:00:00+08:00",
-        "end": "2026-11-19T11:59:00+08:00",
-        "source": "https://endfield.hypergryph.com/news/3893",
-        "rawTitle": "「祖泉的新流」重构寻访1与「细枝申领」重构申领1开放"
-      },
-      {
-        "id": "endfield:5971",
-        "game": "endfield",
-        "name": "「月映申领」限时特卖",
-        "kind": "banner",
-        "start": "2026-11-05T12:00:00+08:00",
-        "end": null,
-        "source": "https://endfield.hypergryph.com/news/5971",
-        "rawTitle": "「月映申领」限时特卖说明"
-      },
-      {
-        "id": "endfield:7204",
-        "game": "endfield",
-        "name": "「烟火邀星河」特许寻访",
-        "kind": "banner",
-        "start": "2026-11-05T12:00:00+08:00",
-        "end": null,
-        "source": "https://endfield.hypergryph.com/news/7204",
-        "rawTitle": "「烟火邀星河」特许寻访说明"
-      },
-      {
-        "id": "endfield:5979",
-        "game": "endfield",
-        "name": "「穿越甚大蘑境与你相逢」版本更新",
-        "kind": "version",
-        "start": "2026-11-25T06:00:00+08:00",
-        "end": "2026-11-25T12:00:00+08:00",
-        "guide": "完成支线任务「蜜饼是我的祈愿」，可获得【嵌晶玉】×600、【初级认知载体】等奖励。",
-        "source": "https://endfield.hypergryph.com/news/5979",
-        "rawTitle": "「穿越甚大蘑境与你相逢」版本更新说明"
-      },
-      {
-        "id": "endfield:6083",
-        "game": "endfield",
-        "name": "「恣游申领」限时特卖",
-        "kind": "banner",
-        "start": "2026-11-25T12:00:00+08:00",
-        "end": null,
-        "source": "https://endfield.hypergryph.com/news/6083",
-        "rawTitle": "「恣游申领」限时特卖说明"
-      },
-      {
-        "id": "endfield:7201",
-        "game": "endfield",
-        "name": "「致每一个飘游之愿」重构寻访1与「飘行申领」重构申领1开放",
-        "kind": "banner",
-        "start": "2026-11-25T12:00:00+08:00",
-        "end": "2026-12-16T11:59:00+08:00",
-        "source": "https://endfield.hypergryph.com/news/7201",
-        "rawTitle": "「致每一个飘游之愿」重构寻访1与「飘行申领」重构申领1开放"
-      },
-      {
-        "id": "endfield:8535",
-        "game": "endfield",
-        "name": "「锻砧、行囊与蜜糖」特许寻访",
-        "kind": "banner",
-        "start": "2026-11-25T12:00:00+08:00",
-        "end": "2026-12-23T11:59:00+08:00",
-        "source": "https://endfield.hypergryph.com/news/8535",
-        "rawTitle": "「锻砧、行囊与蜜糖」特许寻访说明"
-      }
-    ],
     "wuwa": [
       {
         "id": "wuwa:5569:0",
@@ -303,6 +151,158 @@
         "end": "2026-12-21T03:59:00+08:00",
         "source": "https://mc.kurogames.com/main/news/detail/5779",
         "rawTitle": "「旧梦凋零的百合」3.8版本内容说明"
+      }
+    ],
+    "arknights": [
+      {
+        "id": "arknights:4916",
+        "game": "arknights",
+        "name": "[限定寻访·庆典]【将雪投火】限时寻访即将开启",
+        "kind": "banner",
+        "start": "2026-11-01T12:00:00+08:00",
+        "end": "2026-11-15T03:59:00+08:00",
+        "guide": "活动期间【限定寻访·庆典】-【将雪投火】寻访开启，该寻访中以下干员出现率上升",
+        "source": "https://ak.hypergryph.com/news/4916",
+        "rawTitle": "[限定寻访·庆典]【将雪投火】限时寻访即将开启"
+      },
+      {
+        "id": "arknights:0787",
+        "game": "arknights",
+        "name": "2026感谢庆典即将开启",
+        "kind": "event",
+        "start": "2026-11-01T12:00:00+08:00",
+        "end": "2026-11-22T03:59:00+08:00",
+        "reward": "乌萨斯汇编集（使用后随机获得指定养成素材）、高级养成素材、龙门币、作战记录等",
+        "guide": "活动期间将开放「时间啊，向前！」活动关卡，玩家可通过活动关卡作战、战时新闻委员会、活动任务及活动商店兑换获取相关活动奖励",
+        "source": "https://ak.hypergryph.com/news/0787",
+        "rawTitle": "[活动预告]2026感谢庆典即将开启"
+      },
+      {
+        "id": "arknights:2808",
+        "game": "arknights",
+        "name": "SideStory「雪山降临1101」复刻即将开启",
+        "kind": "event",
+        "start": "2026-11-22T04:00:00+08:00",
+        "end": "2026-12-06T03:59:00+08:00",
+        "reward": "应急救援包（使用后随机获得指定养成素材）、高级养成素材、龙门币、作战记录等",
+        "guide": "活动期间将开放「雪山降临1101」活动关卡，玩家可通过活动关卡作战、喀兰贸易技术研发部、活动任务及活动商店兑换获取相关活动奖励",
+        "source": "https://ak.hypergryph.com/news/2808",
+        "rawTitle": "[活动预告]SideStory「雪山降临1101」复刻即将开启"
+      },
+      {
+        "id": "arknights:6239",
+        "game": "arknights",
+        "name": "12月02日06:00版本更新停机维护公告",
+        "kind": "version",
+        "start": "2026-12-02T06:00:00+08:00",
+        "end": "2026-12-02T12:00:00+08:00",
+        "source": "https://ak.hypergryph.com/news/6239",
+        "rawTitle": "[明日方舟]12月02日06:00版本更新停机维护公告"
+      },
+      {
+        "id": "arknights:8560",
+        "game": "arknights",
+        "name": "「星星不愿入睡」创作征集活动开启",
+        "kind": "event",
+        "start": "2026-12-02T12:00:00+08:00",
+        "end": "2027-01-04T23:59:00+08:00",
+        "source": "https://ak.hypergryph.com/news/8560",
+        "rawTitle": "「星星不愿入睡」创作征集活动开启"
+      },
+      {
+        "id": "arknights:4913",
+        "game": "arknights",
+        "name": "SideStory「星星不愿入睡」限时活动即将开启",
+        "kind": "event",
+        "start": "2026-12-02T12:00:00+08:00",
+        "end": "2026-12-23T03:59:00+08:00",
+        "reward": "活动干员【★★★★★：初旬】、【梦途休憩小屋】家具（部分）、模组养成材料、「小仙女的赠礼」等",
+        "guide": "活动期间将开放「星星不愿入睡」活动关卡，玩家可通过活动关卡作战、完成相关活动任务以及活动商店获取相关活动奖励",
+        "source": "https://ak.hypergryph.com/news/4913",
+        "rawTitle": "[活动预告]SideStory「星星不愿入睡」限时活动即将开启"
+      }
+    ],
+    "endfield": [
+      {
+        "id": "endfield:8548",
+        "game": "endfield",
+        "name": "「万物更新」特许寻访",
+        "kind": "banner",
+        "start": "2026-10-15T12:00:00+08:00",
+        "end": "2026-11-05T11:59:00+08:00",
+        "source": "https://endfield.hypergryph.com/news/8548",
+        "rawTitle": "「万物更新」特许寻访说明"
+      },
+      {
+        "id": "endfield:3893",
+        "game": "endfield",
+        "name": "「祖泉的新流」重构寻访1与「细枝申领」重构申领1开放",
+        "kind": "banner",
+        "start": "2026-10-29T12:00:00+08:00",
+        "end": "2026-11-19T11:59:00+08:00",
+        "source": "https://endfield.hypergryph.com/news/3893",
+        "rawTitle": "「祖泉的新流」重构寻访1与「细枝申领」重构申领1开放"
+      },
+      {
+        "id": "endfield:5971",
+        "game": "endfield",
+        "name": "「月映申领」限时特卖",
+        "kind": "banner",
+        "start": "2026-11-05T12:00:00+08:00",
+        "end": null,
+        "source": "https://endfield.hypergryph.com/news/5971",
+        "rawTitle": "「月映申领」限时特卖说明"
+      },
+      {
+        "id": "endfield:7204",
+        "game": "endfield",
+        "name": "「烟火邀星河」特许寻访",
+        "kind": "banner",
+        "start": "2026-11-05T12:00:00+08:00",
+        "end": null,
+        "source": "https://endfield.hypergryph.com/news/7204",
+        "rawTitle": "「烟火邀星河」特许寻访说明"
+      },
+      {
+        "id": "endfield:5979",
+        "game": "endfield",
+        "name": "「穿越甚大蘑境与你相逢」版本更新",
+        "kind": "version",
+        "start": "2026-11-25T06:00:00+08:00",
+        "end": "2026-11-25T12:00:00+08:00",
+        "guide": "完成支线任务「蜜饼是我的祈愿」，可获得【嵌晶玉】×600、【初级认知载体】等奖励。",
+        "source": "https://endfield.hypergryph.com/news/5979",
+        "rawTitle": "「穿越甚大蘑境与你相逢」版本更新说明"
+      },
+      {
+        "id": "endfield:6083",
+        "game": "endfield",
+        "name": "「恣游申领」限时特卖",
+        "kind": "banner",
+        "start": "2026-11-25T12:00:00+08:00",
+        "end": null,
+        "source": "https://endfield.hypergryph.com/news/6083",
+        "rawTitle": "「恣游申领」限时特卖说明"
+      },
+      {
+        "id": "endfield:7201",
+        "game": "endfield",
+        "name": "「致每一个飘游之愿」重构寻访1与「飘行申领」重构申领1开放",
+        "kind": "banner",
+        "start": "2026-11-25T12:00:00+08:00",
+        "end": "2026-12-16T11:59:00+08:00",
+        "source": "https://endfield.hypergryph.com/news/7201",
+        "rawTitle": "「致每一个飘游之愿」重构寻访1与「飘行申领」重构申领1开放"
+      },
+      {
+        "id": "endfield:8535",
+        "game": "endfield",
+        "name": "「锻砧、行囊与蜜糖」特许寻访",
+        "kind": "banner",
+        "start": "2026-11-25T12:00:00+08:00",
+        "end": "2026-12-23T11:59:00+08:00",
+        "source": "https://endfield.hypergryph.com/news/8535",
+        "rawTitle": "「锻砧、行囊与蜜糖」特许寻访说明"
       }
     ],
     "zzz": [
@@ -587,41 +587,40 @@
     ]
   },
   "status": {
+    "wuwa": {
+      "game": "wuwa",
+      "ok": true,
+      "fetchedAt": "2026-12-03T06:04:19.308Z",
+      "count": 15
+    },
     "arknights": {
       "game": "arknights",
       "ok": true,
-      "fetchedAt": "2026-12-02T05:22:17.331Z",
+      "fetchedAt": "2026-12-03T06:04:19.308Z",
       "count": 6
     },
     "endfield": {
       "game": "endfield",
       "ok": true,
-      "fetchedAt": "2026-12-02T05:22:17.331Z",
+      "fetchedAt": "2026-12-03T06:04:19.308Z",
       "count": 8
-    },
-    "wuwa": {
-      "game": "wuwa",
-      "ok": false,
-      "fetchedAt": "2026-12-02T05:22:17.331Z",
-      "error": "fetch failed（cause: Connect Timeout Error (attempted addresses: 59.108.140.6:443, 59.108.140.8:443, 59.108.140.11:443, 59.108.140.12:443, 59.108.140.10:443, 59.108.140.7:443, 59.108.140.13:443, 59.108.140.9:443, timeout: 10000ms)）",
-      "count": 15
     },
     "zzz": {
       "game": "zzz",
       "ok": true,
-      "fetchedAt": "2026-12-02T05:22:17.331Z",
+      "fetchedAt": "2026-12-03T06:04:19.308Z",
       "count": 10
     },
     "genshin": {
       "game": "genshin",
       "ok": true,
-      "fetchedAt": "2026-12-02T05:22:17.331Z",
+      "fetchedAt": "2026-12-03T06:04:19.308Z",
       "count": 9
     },
     "hsr": {
       "game": "hsr",
       "ok": true,
-      "fetchedAt": "2026-12-02T05:22:17.331Z",
+      "fetchedAt": "2026-12-03T06:04:19.308Z",
       "count": 8
     }
   }
