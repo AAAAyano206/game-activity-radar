@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T06:04:19.308Z",
+  "generatedAt": "2026-12-04T07:29:09.818Z",
   "games": {
     "wuwa": [
       {
@@ -378,6 +378,17 @@
         "rawTitle": "「潜能预演·惊雷飞羽」活动说明"
       },
       {
+        "id": "zzz:79857567",
+        "game": "zzz",
+        "name": "「点映返礼」活动说明",
+        "kind": "event",
+        "start": "2026-12-02T06:00:00+08:00",
+        "end": "2027-01-13T05:59:00+08:00",
+        "reward": "奖励 • 累计获取15000纪念票根：挽昼主题动态壁纸[静候驰骋]、挽昼主题导览套件[「闪光三重奏」·主题]&[「闪光三重奏」·挂坠]、活动专属动态名片[未眠之昼] ※ 活动进度达到指定档位后，绳匠需在活动页面点击领取奖励。 ※ 请绳匠在3",
+        "source": "https://www.miyoushe.com/zzz/article/79857567",
+        "rawTitle": "「点映返礼」活动说明"
+      },
+      {
         "id": "zzz:79886909",
         "game": "zzz",
         "name": "「特别访客」活动说明",
@@ -409,17 +420,6 @@
       }
     ],
     "genshin": [
-      {
-        "id": "genshin:79322732",
-        "game": "genshin",
-        "name": "「坏灭肇始之时」7.2版本更新说明",
-        "kind": "version",
-        "start": "2026-11-04T06:00:00+08:00",
-        "end": "2026-11-04T11:00:00+08:00",
-        "reward": "完成任务获得：「基捷鸡」、「鱼子酱布林饼」、「雪色夜曲」。 ○「至冬」NPC「莎别夏」：「酸辣杂拌汤」。 2. 新增特色料理： ○米提亚特色料理：「『能量补充餐』」。 ○瓦列里特色料理：「『应急防御墙』」。 3. 新增「至冬·冰与苍星的圣都",
-        "source": "https://www.miyoushe.com/ys/article/79322732",
-        "rawTitle": "「坏灭肇始之时」7.2版本更新说明"
-      },
       {
         "id": "genshin:79287288",
         "game": "genshin",
@@ -590,37 +590,37 @@
     "wuwa": {
       "game": "wuwa",
       "ok": true,
-      "fetchedAt": "2026-12-03T06:04:19.308Z",
+      "fetchedAt": "2026-12-04T07:29:09.818Z",
       "count": 15
     },
     "arknights": {
       "game": "arknights",
       "ok": true,
-      "fetchedAt": "2026-12-03T06:04:19.308Z",
+      "fetchedAt": "2026-12-04T07:29:09.818Z",
       "count": 6
     },
     "endfield": {
       "game": "endfield",
       "ok": true,
-      "fetchedAt": "2026-12-03T06:04:19.308Z",
+      "fetchedAt": "2026-12-04T07:29:09.818Z",
       "count": 8
     },
     "zzz": {
       "game": "zzz",
       "ok": true,
-      "fetchedAt": "2026-12-03T06:04:19.308Z",
-      "count": 10
+      "fetchedAt": "2026-12-04T07:29:09.818Z",
+      "count": 11
     },
     "genshin": {
       "game": "genshin",
       "ok": true,
-      "fetchedAt": "2026-12-03T06:04:19.308Z",
-      "count": 9
+      "fetchedAt": "2026-12-04T07:29:09.818Z",
+      "count": 8
     },
     "hsr": {
       "game": "hsr",
       "ok": true,
-      "fetchedAt": "2026-12-03T06:04:19.308Z",
+      "fetchedAt": "2026-12-04T07:29:09.818Z",
       "count": 8
     }
   }
