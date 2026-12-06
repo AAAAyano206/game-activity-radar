@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T23:44:16.221Z",
+  "generatedAt": "2026-12-06T05:26:50.020Z",
   "games": {
     "wuwa": [
       {
@@ -275,6 +275,110 @@
         "rawTitle": "「锻砧、行囊与蜜糖」特许寻访说明"
       }
     ],
+    "hsr": [
+      {
+        "id": "hsr:46861607",
+        "game": "hsr",
+        "name": "4.6版本「月升之前，与兽共舞」版本更新说明",
+        "kind": "version",
+        "start": "2026-09-28T06:00:00+08:00",
+        "end": "2026-11-11T06:00:00+08:00",
+        "source": "https://www.miyoushe.com/sr/article/46861607",
+        "rawTitle": "4.6版本「月升之前，与兽共舞」版本更新说明"
+      },
+      {
+        "id": "hsr:47142215:2",
+        "game": "hsr",
+        "name": "4.6版本活动跃迁（其二）",
+        "kind": "banner",
+        "start": "2026-10-21T12:00:00+08:00",
+        "end": "2026-11-10T15:00:00+08:00",
+        "source": "https://www.miyoushe.com/sr/article/47142215",
+        "rawTitle": "4.6版本活动跃迁（其二）"
+      },
+      {
+        "id": "hsr:79191334",
+        "game": "hsr",
+        "name": "「花藏繁生」活动：拟造花萼限时双倍掉落",
+        "kind": "event",
+        "start": "2026-10-30T04:00:00+08:00",
+        "end": "2026-11-11T03:59:00+08:00",
+        "source": "https://www.miyoushe.com/sr/article/79191334",
+        "rawTitle": "「花藏繁生」活动：拟造花萼限时双倍掉落"
+      },
+      {
+        "id": "hsr:79450189",
+        "game": "hsr",
+        "name": "「奇库寻遗」：参与活动获取+15五星遗器！",
+        "kind": "event",
+        "start": "2026-11-11T06:00:00+08:00",
+        "end": "2026-12-23T03:59:00+08:00",
+        "reward": "活动奖励 ▌活动说明 ● 通过「奇库寻遗」活动，最多可获取6件不同部位、初始副属性为4条的+15五星遗器。 ● 活动期间，可通过完成一系列任务获得道具「权限卡」。 ● 消耗「权限卡」开箱获取遗器前，开拓者可设置一位角色，系统将会推荐适合该角",
+        "source": "https://www.miyoushe.com/sr/article/79450189",
+        "rawTitle": "「奇库寻遗」：参与活动获取+15五星遗器！"
+      },
+      {
+        "id": "hsr:79401975",
+        "game": "hsr",
+        "name": "4.7版本「无名勋礼」更新",
+        "kind": "event",
+        "start": "2026-11-11T06:00:00+08:00",
+        "end": "2026-12-21T03:59:00+08:00",
+        "source": "https://www.miyoushe.com/sr/article/79401975",
+        "rawTitle": "4.7版本「无名勋礼」更新"
+      },
+      {
+        "id": "hsr:79482327",
+        "game": "hsr",
+        "name": "4.7版本「此刻，将群星付之一笑」版本更新说明",
+        "kind": "version",
+        "start": "2026-11-11T06:00:00+08:00",
+        "end": "2026-12-23T06:00:00+08:00",
+        "source": "https://www.miyoushe.com/sr/article/79482327",
+        "rawTitle": "4.7版本「此刻，将群星付之一笑」版本更新说明"
+      },
+      {
+        "id": "hsr:79466344:2",
+        "game": "hsr",
+        "name": "4.7版本活动跃迁（其一）",
+        "kind": "banner",
+        "start": "2026-11-11T06:00:00+08:00",
+        "end": "2026-12-02T11:59:00+08:00",
+        "source": "https://www.miyoushe.com/sr/article/79466344",
+        "rawTitle": "4.7版本活动跃迁（其一）"
+      },
+      {
+        "id": "hsr:79519029",
+        "game": "hsr",
+        "name": "听歌领80星琼！歌曲「无中生有」音乐活动正式上线",
+        "kind": "event",
+        "start": "2026-11-12T12:00:00+08:00",
+        "end": "2026-11-29T23:59:00+08:00",
+        "reward": "活动奖励 星琼*80（限量300万份，先到先得） （QQ音乐×酷狗音乐各40星琼） ▌温馨提示 ●开拓者需完成开拓任务「湛蓝星」-「宇宙安宁片刻」后开启【邮件】功能，方可激活道具礼包，且每个UID限领1次； ●兑换码有效期截止至2026年1",
+        "source": "https://www.miyoushe.com/sr/article/79519029",
+        "rawTitle": "听歌领80星琼！歌曲「无中生有」音乐活动正式上线"
+      },
+      {
+        "id": "hsr:79712872",
+        "game": "hsr",
+        "name": "「位面分裂」活动：位面饰品限时双倍掉落",
+        "kind": "event",
+        "start": "2026-11-23T04:00:00+08:00",
+        "end": "2026-12-07T03:59:00+08:00",
+        "source": "https://www.miyoushe.com/sr/article/79712872",
+        "rawTitle": "「位面分裂」活动：位面饰品限时双倍掉落"
+      },
+      {
+        "id": "hsr:79878794:2",
+        "game": "hsr",
+        "name": "4.7版本活动跃迁（其二）",
+        "kind": "banner",
+        "start": "2026-12-02T12:00:00+08:00",
+        "end": "2026-12-22T15:00:00+08:00",
+        "source": "https://www.miyoushe.com/sr/article/79878794",
+        "rawTitle": "4.7版本活动跃迁（其二）"
+      }
+    ],
     "genshin": [
       {
         "id": "genshin:79287288",
@@ -520,148 +624,44 @@
         "source": "https://www.miyoushe.com/zzz/article/79855979",
         "rawTitle": "3.4版本限时频段"
       }
-    ],
-    "hsr": [
-      {
-        "id": "hsr:46861607",
-        "game": "hsr",
-        "name": "4.6版本「月升之前，与兽共舞」版本更新说明",
-        "kind": "version",
-        "start": "2026-09-28T06:00:00+08:00",
-        "end": "2026-11-11T06:00:00+08:00",
-        "source": "https://www.miyoushe.com/sr/article/46861607",
-        "rawTitle": "4.6版本「月升之前，与兽共舞」版本更新说明"
-      },
-      {
-        "id": "hsr:47142215:2",
-        "game": "hsr",
-        "name": "4.6版本活动跃迁（其二）",
-        "kind": "banner",
-        "start": "2026-10-21T12:00:00+08:00",
-        "end": "2026-11-10T15:00:00+08:00",
-        "source": "https://www.miyoushe.com/sr/article/47142215",
-        "rawTitle": "4.6版本活动跃迁（其二）"
-      },
-      {
-        "id": "hsr:79191334",
-        "game": "hsr",
-        "name": "「花藏繁生」活动：拟造花萼限时双倍掉落",
-        "kind": "event",
-        "start": "2026-10-30T04:00:00+08:00",
-        "end": "2026-11-11T03:59:00+08:00",
-        "source": "https://www.miyoushe.com/sr/article/79191334",
-        "rawTitle": "「花藏繁生」活动：拟造花萼限时双倍掉落"
-      },
-      {
-        "id": "hsr:79450189",
-        "game": "hsr",
-        "name": "「奇库寻遗」：参与活动获取+15五星遗器！",
-        "kind": "event",
-        "start": "2026-11-11T06:00:00+08:00",
-        "end": "2026-12-23T03:59:00+08:00",
-        "reward": "活动奖励 ▌活动说明 ● 通过「奇库寻遗」活动，最多可获取6件不同部位、初始副属性为4条的+15五星遗器。 ● 活动期间，可通过完成一系列任务获得道具「权限卡」。 ● 消耗「权限卡」开箱获取遗器前，开拓者可设置一位角色，系统将会推荐适合该角",
-        "source": "https://www.miyoushe.com/sr/article/79450189",
-        "rawTitle": "「奇库寻遗」：参与活动获取+15五星遗器！"
-      },
-      {
-        "id": "hsr:79401975",
-        "game": "hsr",
-        "name": "4.7版本「无名勋礼」更新",
-        "kind": "event",
-        "start": "2026-11-11T06:00:00+08:00",
-        "end": "2026-12-21T03:59:00+08:00",
-        "source": "https://www.miyoushe.com/sr/article/79401975",
-        "rawTitle": "4.7版本「无名勋礼」更新"
-      },
-      {
-        "id": "hsr:79482327",
-        "game": "hsr",
-        "name": "4.7版本「此刻，将群星付之一笑」版本更新说明",
-        "kind": "version",
-        "start": "2026-11-11T06:00:00+08:00",
-        "end": "2026-12-23T06:00:00+08:00",
-        "source": "https://www.miyoushe.com/sr/article/79482327",
-        "rawTitle": "4.7版本「此刻，将群星付之一笑」版本更新说明"
-      },
-      {
-        "id": "hsr:79466344:2",
-        "game": "hsr",
-        "name": "4.7版本活动跃迁（其一）",
-        "kind": "banner",
-        "start": "2026-11-11T06:00:00+08:00",
-        "end": "2026-12-02T11:59:00+08:00",
-        "source": "https://www.miyoushe.com/sr/article/79466344",
-        "rawTitle": "4.7版本活动跃迁（其一）"
-      },
-      {
-        "id": "hsr:79519029",
-        "game": "hsr",
-        "name": "听歌领80星琼！歌曲「无中生有」音乐活动正式上线",
-        "kind": "event",
-        "start": "2026-11-12T12:00:00+08:00",
-        "end": "2026-11-29T23:59:00+08:00",
-        "reward": "活动奖励 星琼*80（限量300万份，先到先得） （QQ音乐×酷狗音乐各40星琼） ▌温馨提示 ●开拓者需完成开拓任务「湛蓝星」-「宇宙安宁片刻」后开启【邮件】功能，方可激活道具礼包，且每个UID限领1次； ●兑换码有效期截止至2026年1",
-        "source": "https://www.miyoushe.com/sr/article/79519029",
-        "rawTitle": "听歌领80星琼！歌曲「无中生有」音乐活动正式上线"
-      },
-      {
-        "id": "hsr:79712872",
-        "game": "hsr",
-        "name": "「位面分裂」活动：位面饰品限时双倍掉落",
-        "kind": "event",
-        "start": "2026-11-23T04:00:00+08:00",
-        "end": "2026-12-07T03:59:00+08:00",
-        "source": "https://www.miyoushe.com/sr/article/79712872",
-        "rawTitle": "「位面分裂」活动：位面饰品限时双倍掉落"
-      },
-      {
-        "id": "hsr:79878794:2",
-        "game": "hsr",
-        "name": "4.7版本活动跃迁（其二）",
-        "kind": "banner",
-        "start": "2026-12-02T12:00:00+08:00",
-        "end": "2026-12-22T15:00:00+08:00",
-        "source": "https://www.miyoushe.com/sr/article/79878794",
-        "rawTitle": "4.7版本活动跃迁（其二）"
-      }
     ]
   },
   "status": {
     "wuwa": {
       "game": "wuwa",
       "ok": true,
-      "fetchedAt": "2026-12-05T23:44:16.221Z",
+      "fetchedAt": "2026-12-06T05:26:50.020Z",
       "count": 15
     },
     "arknights": {
       "game": "arknights",
       "ok": true,
-      "fetchedAt": "2026-12-05T23:44:16.221Z",
+      "fetchedAt": "2026-12-06T05:26:50.020Z",
       "count": 6
     },
     "endfield": {
       "game": "endfield",
       "ok": true,
-      "fetchedAt": "2026-12-05T23:44:16.221Z",
+      "fetchedAt": "2026-12-06T05:26:50.020Z",
       "count": 5
+    },
+    "hsr": {
+      "game": "hsr",
+      "ok": true,
+      "fetchedAt": "2026-12-06T05:26:50.020Z",
+      "count": 10
     },
     "genshin": {
       "game": "genshin",
       "ok": true,
-      "fetchedAt": "2026-12-05T23:44:16.221Z",
+      "fetchedAt": "2026-12-06T05:26:50.020Z",
       "count": 9
     },
     "zzz": {
       "game": "zzz",
       "ok": true,
-      "fetchedAt": "2026-12-05T23:44:16.221Z",
+      "fetchedAt": "2026-12-06T05:26:50.020Z",
       "count": 15
-    },
-    "hsr": {
-      "game": "hsr",
-      "ok": true,
-      "fetchedAt": "2026-12-05T23:44:16.221Z",
-      "count": 10
     }
   }
 }
