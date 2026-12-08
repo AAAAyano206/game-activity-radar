@@ -1,75 +1,6 @@
 {
-  "generatedAt": "2026-12-08T09:29:44.968Z",
+  "generatedAt": "2026-12-08T22:57:26.114Z",
   "games": {
-    "arknights": [
-      {
-        "id": "arknights:4916",
-        "game": "arknights",
-        "name": "[限定寻访·庆典]【将雪投火】限时寻访即将开启",
-        "kind": "banner",
-        "start": "2026-11-01T12:00:00+08:00",
-        "end": "2026-11-15T03:59:00+08:00",
-        "guide": "活动期间【限定寻访·庆典】-【将雪投火】寻访开启，该寻访中以下干员出现率上升",
-        "source": "https://ak.hypergryph.com/news/4916",
-        "rawTitle": "[限定寻访·庆典]【将雪投火】限时寻访即将开启"
-      },
-      {
-        "id": "arknights:0787",
-        "game": "arknights",
-        "name": "2026感谢庆典即将开启",
-        "kind": "event",
-        "start": "2026-11-01T12:00:00+08:00",
-        "end": "2026-11-22T03:59:00+08:00",
-        "reward": "乌萨斯汇编集（使用后随机获得指定养成素材）、高级养成素材、龙门币、作战记录等",
-        "guide": "活动期间将开放「时间啊，向前！」活动关卡，玩家可通过活动关卡作战、战时新闻委员会、活动任务及活动商店兑换获取相关活动奖励",
-        "source": "https://ak.hypergryph.com/news/0787",
-        "rawTitle": "[活动预告]2026感谢庆典即将开启"
-      },
-      {
-        "id": "arknights:2808",
-        "game": "arknights",
-        "name": "SideStory「雪山降临1101」复刻即将开启",
-        "kind": "event",
-        "start": "2026-11-22T04:00:00+08:00",
-        "end": "2026-12-06T03:59:00+08:00",
-        "reward": "应急救援包（使用后随机获得指定养成素材）、高级养成素材、龙门币、作战记录等",
-        "guide": "活动期间将开放「雪山降临1101」活动关卡，玩家可通过活动关卡作战、喀兰贸易技术研发部、活动任务及活动商店兑换获取相关活动奖励",
-        "source": "https://ak.hypergryph.com/news/2808",
-        "rawTitle": "[活动预告]SideStory「雪山降临1101」复刻即将开启"
-      },
-      {
-        "id": "arknights:6239",
-        "game": "arknights",
-        "name": "12月02日06:00版本更新停机维护公告",
-        "kind": "version",
-        "start": "2026-12-02T06:00:00+08:00",
-        "end": "2026-12-02T12:00:00+08:00",
-        "source": "https://ak.hypergryph.com/news/6239",
-        "rawTitle": "[明日方舟]12月02日06:00版本更新停机维护公告"
-      },
-      {
-        "id": "arknights:8560",
-        "game": "arknights",
-        "name": "「星星不愿入睡」创作征集活动开启",
-        "kind": "event",
-        "start": "2026-12-02T12:00:00+08:00",
-        "end": "2027-01-04T23:59:00+08:00",
-        "source": "https://ak.hypergryph.com/news/8560",
-        "rawTitle": "「星星不愿入睡」创作征集活动开启"
-      },
-      {
-        "id": "arknights:4913",
-        "game": "arknights",
-        "name": "SideStory「星星不愿入睡」限时活动即将开启",
-        "kind": "event",
-        "start": "2026-12-02T12:00:00+08:00",
-        "end": "2026-12-23T03:59:00+08:00",
-        "reward": "活动干员【★★★★★：初旬】、【梦途休憩小屋】家具（部分）、模组养成材料、「小仙女的赠礼」等",
-        "guide": "活动期间将开放「星星不愿入睡」活动关卡，玩家可通过活动关卡作战、完成相关活动任务以及活动商店获取相关活动奖励",
-        "source": "https://ak.hypergryph.com/news/4913",
-        "rawTitle": "[活动预告]SideStory「星星不愿入睡」限时活动即将开启"
-      }
-    ],
     "wuwa": [
       {
         "id": "wuwa:5569:0",
@@ -118,16 +49,6 @@
         "kind": "event",
         "start": "2026-10-22T10:00:00+08:00",
         "end": "2026-11-11T03:59:00+08:00",
-        "source": "https://mc.kurogames.com/main/news/detail/5569",
-        "rawTitle": "「镜锁妄世，心照红尘」3.7版本内容说明"
-      },
-      {
-        "id": "wuwa:5569:3",
-        "game": "wuwa",
-        "name": "无音消除 休闲活动",
-        "kind": "event",
-        "start": "2026-10-22T10:00:00+08:00",
-        "end": "2026-11-09T03:59:00+08:00",
         "source": "https://mc.kurogames.com/main/news/detail/5569",
         "rawTitle": "「镜锁妄世，心照红尘」3.7版本内容说明"
       },
@@ -222,6 +143,75 @@
         "rawTitle": "「旧梦凋零的百合」3.8版本内容说明"
       }
     ],
+    "arknights": [
+      {
+        "id": "arknights:4916",
+        "game": "arknights",
+        "name": "[限定寻访·庆典]【将雪投火】限时寻访即将开启",
+        "kind": "banner",
+        "start": "2026-11-01T12:00:00+08:00",
+        "end": "2026-11-15T03:59:00+08:00",
+        "guide": "活动期间【限定寻访·庆典】-【将雪投火】寻访开启，该寻访中以下干员出现率上升",
+        "source": "https://ak.hypergryph.com/news/4916",
+        "rawTitle": "[限定寻访·庆典]【将雪投火】限时寻访即将开启"
+      },
+      {
+        "id": "arknights:0787",
+        "game": "arknights",
+        "name": "2026感谢庆典即将开启",
+        "kind": "event",
+        "start": "2026-11-01T12:00:00+08:00",
+        "end": "2026-11-22T03:59:00+08:00",
+        "reward": "乌萨斯汇编集（使用后随机获得指定养成素材）、高级养成素材、龙门币、作战记录等",
+        "guide": "活动期间将开放「时间啊，向前！」活动关卡，玩家可通过活动关卡作战、战时新闻委员会、活动任务及活动商店兑换获取相关活动奖励",
+        "source": "https://ak.hypergryph.com/news/0787",
+        "rawTitle": "[活动预告]2026感谢庆典即将开启"
+      },
+      {
+        "id": "arknights:2808",
+        "game": "arknights",
+        "name": "SideStory「雪山降临1101」复刻即将开启",
+        "kind": "event",
+        "start": "2026-11-22T04:00:00+08:00",
+        "end": "2026-12-06T03:59:00+08:00",
+        "reward": "应急救援包（使用后随机获得指定养成素材）、高级养成素材、龙门币、作战记录等",
+        "guide": "活动期间将开放「雪山降临1101」活动关卡，玩家可通过活动关卡作战、喀兰贸易技术研发部、活动任务及活动商店兑换获取相关活动奖励",
+        "source": "https://ak.hypergryph.com/news/2808",
+        "rawTitle": "[活动预告]SideStory「雪山降临1101」复刻即将开启"
+      },
+      {
+        "id": "arknights:6239",
+        "game": "arknights",
+        "name": "12月02日06:00版本更新停机维护公告",
+        "kind": "version",
+        "start": "2026-12-02T06:00:00+08:00",
+        "end": "2026-12-02T12:00:00+08:00",
+        "source": "https://ak.hypergryph.com/news/6239",
+        "rawTitle": "[明日方舟]12月02日06:00版本更新停机维护公告"
+      },
+      {
+        "id": "arknights:8560",
+        "game": "arknights",
+        "name": "「星星不愿入睡」创作征集活动开启",
+        "kind": "event",
+        "start": "2026-12-02T12:00:00+08:00",
+        "end": "2027-01-04T23:59:00+08:00",
+        "source": "https://ak.hypergryph.com/news/8560",
+        "rawTitle": "「星星不愿入睡」创作征集活动开启"
+      },
+      {
+        "id": "arknights:4913",
+        "game": "arknights",
+        "name": "SideStory「星星不愿入睡」限时活动即将开启",
+        "kind": "event",
+        "start": "2026-12-02T12:00:00+08:00",
+        "end": "2026-12-23T03:59:00+08:00",
+        "reward": "活动干员【★★★★★：初旬】、【梦途休憩小屋】家具（部分）、模组养成材料、「小仙女的赠礼」等",
+        "guide": "活动期间将开放「星星不愿入睡」活动关卡，玩家可通过活动关卡作战、完成相关活动任务以及活动商店获取相关活动奖励",
+        "source": "https://ak.hypergryph.com/news/4913",
+        "rawTitle": "[活动预告]SideStory「星星不愿入睡」限时活动即将开启"
+      }
+    ],
     "endfield": [
       {
         "id": "endfield:3893",
@@ -307,25 +297,35 @@
         "rawTitle": "「花藏繁生」活动：拟造花萼限时双倍掉落"
       },
       {
+        "id": "hsr:79401975",
+        "game": "hsr",
+        "name": "4.7版本「无名勋礼」更新",
+        "kind": "event",
+        "start": "2026-11-07T12:00:00+08:00",
+        "end": "2026-12-21T03:59:00+08:00",
+        "source": "https://www.miyoushe.com/sr/article/79401975",
+        "rawTitle": "4.7版本「无名勋礼」更新"
+      },
+      {
         "id": "hsr:79450189",
         "game": "hsr",
         "name": "「奇库寻遗」：参与活动获取+15五星遗器！",
         "kind": "event",
-        "start": "2026-11-11T06:00:00+08:00",
+        "start": "2026-11-09T13:30:00+08:00",
         "end": "2026-12-23T03:59:00+08:00",
         "reward": "活动奖励 ▌活动说明 ● 通过「奇库寻遗」活动，最多可获取6件不同部位、初始副属性为4条的+15五星遗器。 ● 活动期间，可通过完成一系列任务获得道具「权限卡」。 ● 消耗「权限卡」开箱获取遗器前，开拓者可设置一位角色，系统将会推荐适合该角",
         "source": "https://www.miyoushe.com/sr/article/79450189",
         "rawTitle": "「奇库寻遗」：参与活动获取+15五星遗器！"
       },
       {
-        "id": "hsr:79401975",
+        "id": "hsr:79466344:2",
         "game": "hsr",
-        "name": "4.7版本「无名勋礼」更新",
-        "kind": "event",
-        "start": "2026-11-11T06:00:00+08:00",
-        "end": "2026-12-21T03:59:00+08:00",
-        "source": "https://www.miyoushe.com/sr/article/79401975",
-        "rawTitle": "4.7版本「无名勋礼」更新"
+        "name": "4.7版本活动跃迁（其一）",
+        "kind": "banner",
+        "start": "2026-11-10T11:00:00+08:00",
+        "end": "2026-12-02T11:59:00+08:00",
+        "source": "https://www.miyoushe.com/sr/article/79466344",
+        "rawTitle": "4.7版本活动跃迁（其一）"
       },
       {
         "id": "hsr:79482327",
@@ -336,16 +336,6 @@
         "end": "2026-12-23T06:00:00+08:00",
         "source": "https://www.miyoushe.com/sr/article/79482327",
         "rawTitle": "4.7版本「此刻，将群星付之一笑」版本更新说明"
-      },
-      {
-        "id": "hsr:79466344:2",
-        "game": "hsr",
-        "name": "4.7版本活动跃迁（其一）",
-        "kind": "banner",
-        "start": "2026-11-11T06:00:00+08:00",
-        "end": "2026-12-02T11:59:00+08:00",
-        "source": "https://www.miyoushe.com/sr/article/79466344",
-        "rawTitle": "4.7版本活动跃迁（其一）"
       },
       {
         "id": "hsr:79519029",
@@ -451,6 +441,37 @@
         "rawTitle": "「数据悬赏-实战模拟」活动说明"
       },
       {
+        "id": "zzz:79855979",
+        "game": "zzz",
+        "name": "3.4版本限时频段",
+        "kind": "banner",
+        "start": "2026-11-30T12:10:00+08:00",
+        "end": "2027-01-12T14:59:00+08:00",
+        "source": "https://www.miyoushe.com/zzz/article/79855979",
+        "rawTitle": "3.4版本限时频段"
+      },
+      {
+        "id": "zzz:79857567",
+        "game": "zzz",
+        "name": "「点映返礼」活动说明",
+        "kind": "event",
+        "start": "2026-11-30T14:00:00+08:00",
+        "end": "2027-01-13T05:59:00+08:00",
+        "reward": "奖励 • 累计获取15000纪念票根：挽昼主题动态壁纸[静候驰骋]、挽昼主题导览套件[「闪光三重奏」·主题]&[「闪光三重奏」·挂坠]、活动专属动态名片[未眠之昼] ※ 活动进度达到指定档位后，绳匠需在活动页面点击领取奖励。 ※ 请绳匠在3",
+        "source": "https://www.miyoushe.com/zzz/article/79857567",
+        "rawTitle": "「点映返礼」活动说明"
+      },
+      {
+        "id": "zzz:79862093",
+        "game": "zzz",
+        "name": "「戏梦不知归处」活动说明",
+        "kind": "event",
+        "start": "2026-11-30T19:30:00+08:00",
+        "end": "2027-01-12T03:59:00+08:00",
+        "source": "https://www.miyoushe.com/zzz/article/79862093",
+        "rawTitle": "「戏梦不知归处」活动说明"
+      },
+      {
         "id": "zzz:79880298",
         "game": "zzz",
         "name": "新歌活动丨《绝区零》音乐平台活动现已开启",
@@ -462,55 +483,34 @@
         "rawTitle": "新歌活动丨《绝区零》音乐平台活动现已开启"
       },
       {
+        "id": "zzz:79886909",
+        "game": "zzz",
+        "name": "「特别访客」活动说明",
+        "kind": "event",
+        "start": "2026-12-01T16:00:00+08:00",
+        "end": "2027-02-24T05:59:00+08:00",
+        "source": "https://www.miyoushe.com/zzz/article/79886909",
+        "rawTitle": "「特别访客」活动说明"
+      },
+      {
         "id": "zzz:79887210",
         "game": "zzz",
         "name": "「全新放送」活动说明",
         "kind": "event",
-        "start": "2026-12-02T06:00:00+08:00",
+        "start": "2026-12-01T16:10:00+08:00",
         "end": "2027-01-12T03:59:00+08:00",
         "source": "https://www.miyoushe.com/zzz/article/79887210",
         "rawTitle": "「全新放送」活动说明"
-      },
-      {
-        "id": "zzz:79862093",
-        "game": "zzz",
-        "name": "「戏梦不知归处」活动说明",
-        "kind": "event",
-        "start": "2026-12-02T06:00:00+08:00",
-        "end": "2027-01-12T03:59:00+08:00",
-        "source": "https://www.miyoushe.com/zzz/article/79862093",
-        "rawTitle": "「戏梦不知归处」活动说明"
       },
       {
         "id": "zzz:79887994",
         "game": "zzz",
         "name": "「潜能预演·惊雷飞羽」活动说明",
         "kind": "event",
-        "start": "2026-12-02T06:00:00+08:00",
+        "start": "2026-12-01T16:40:00+08:00",
         "end": "2027-01-13T05:59:00+08:00",
         "source": "https://www.miyoushe.com/zzz/article/79887994",
         "rawTitle": "「潜能预演·惊雷飞羽」活动说明"
-      },
-      {
-        "id": "zzz:79857567",
-        "game": "zzz",
-        "name": "「点映返礼」活动说明",
-        "kind": "event",
-        "start": "2026-12-02T06:00:00+08:00",
-        "end": "2027-01-13T05:59:00+08:00",
-        "reward": "奖励 • 累计获取15000纪念票根：挽昼主题动态壁纸[静候驰骋]、挽昼主题导览套件[「闪光三重奏」·主题]&[「闪光三重奏」·挂坠]、活动专属动态名片[未眠之昼] ※ 活动进度达到指定档位后，绳匠需在活动页面点击领取奖励。 ※ 请绳匠在3",
-        "source": "https://www.miyoushe.com/zzz/article/79857567",
-        "rawTitle": "「点映返礼」活动说明"
-      },
-      {
-        "id": "zzz:79886909",
-        "game": "zzz",
-        "name": "「特别访客」活动说明",
-        "kind": "event",
-        "start": "2026-12-02T06:00:00+08:00",
-        "end": "2027-02-24T05:59:00+08:00",
-        "source": "https://www.miyoushe.com/zzz/article/79886909",
-        "rawTitle": "「特别访客」活动说明"
       },
       {
         "id": "zzz:79904838",
@@ -521,16 +521,6 @@
         "end": "2027-01-13T06:00:00+08:00",
         "source": "https://www.miyoushe.com/zzz/article/79904838",
         "rawTitle": "3.4版本「长日终尽」更新公告"
-      },
-      {
-        "id": "zzz:79855979",
-        "game": "zzz",
-        "name": "3.4版本限时频段",
-        "kind": "banner",
-        "start": "2026-12-02T06:00:00+08:00",
-        "end": "2027-01-12T14:59:00+08:00",
-        "source": "https://www.miyoushe.com/zzz/article/79855979",
-        "rawTitle": "3.4版本限时频段"
       },
       {
         "id": "zzz:80088728",
@@ -545,6 +535,16 @@
     ],
     "genshin": [
       {
+        "id": "genshin:79312623",
+        "game": "genshin",
+        "name": "7.2版本活动祈愿预告第一期",
+        "kind": "banner",
+        "start": "2026-11-03T18:00:00+08:00",
+        "end": "2026-11-24T17:59:00+08:00",
+        "source": "https://www.miyoushe.com/ys/article/79312623",
+        "rawTitle": "7.2版本活动祈愿预告第一期"
+      },
+      {
         "id": "genshin:79287288",
         "game": "genshin",
         "name": "「灵圣纪行」活动说明",
@@ -553,16 +553,6 @@
         "end": "2026-12-14T03:59:00+08:00",
         "source": "https://www.miyoushe.com/ys/article/79287288",
         "rawTitle": "「灵圣纪行」活动说明"
-      },
-      {
-        "id": "genshin:79312623",
-        "game": "genshin",
-        "name": "7.2版本活动祈愿预告第一期",
-        "kind": "banner",
-        "start": "2026-11-04T06:00:00+08:00",
-        "end": "2026-11-24T17:59:00+08:00",
-        "source": "https://www.miyoushe.com/ys/article/79312623",
-        "rawTitle": "7.2版本活动祈愿预告第一期"
       },
       {
         "id": "genshin:79448861",
@@ -637,40 +627,40 @@
     ]
   },
   "status": {
-    "arknights": {
-      "game": "arknights",
-      "ok": true,
-      "fetchedAt": "2026-12-08T09:29:44.968Z",
-      "count": 6
-    },
     "wuwa": {
       "game": "wuwa",
       "ok": true,
-      "fetchedAt": "2026-12-08T09:29:44.968Z",
-      "count": 15
+      "fetchedAt": "2026-12-08T22:57:26.114Z",
+      "count": 14
+    },
+    "arknights": {
+      "game": "arknights",
+      "ok": true,
+      "fetchedAt": "2026-12-08T22:57:26.114Z",
+      "count": 6
     },
     "endfield": {
       "game": "endfield",
       "ok": true,
-      "fetchedAt": "2026-12-08T09:29:44.968Z",
+      "fetchedAt": "2026-12-08T22:57:26.114Z",
       "count": 5
     },
     "hsr": {
       "game": "hsr",
       "ok": true,
-      "fetchedAt": "2026-12-08T09:29:44.968Z",
+      "fetchedAt": "2026-12-08T22:57:26.114Z",
       "count": 10
     },
     "zzz": {
       "game": "zzz",
       "ok": true,
-      "fetchedAt": "2026-12-08T09:29:44.968Z",
+      "fetchedAt": "2026-12-08T22:57:26.114Z",
       "count": 16
     },
     "genshin": {
       "game": "genshin",
       "ok": true,
-      "fetchedAt": "2026-12-08T09:29:44.968Z",
+      "fetchedAt": "2026-12-08T22:57:26.114Z",
       "count": 9
     }
   }
