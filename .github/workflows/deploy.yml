@@ -9,6 +9,7 @@ permissions:
   contents: read
   pages: write
   id-token: write
+  actions: write
 
 concurrency:
   group: pages
@@ -29,9 +30,25 @@ jobs:
       - run: npm run build
 
       - uses: actions/configure-pages@v5
+
+      # rerun 失败 job 时旧的 github-pages artifact 会残留，deploy-pages 看到两个同名 artifact 会报错
+      - name: 清理残留的 github-pages artifact
+        run: |
+          for id in $(curl -s -H "Authorization: Bearer ${{ github.token }}" \
+            "https://api.github.com/repos/${{ github.repository }}/actions/runs/${{ github.run_id }}/artifacts" \
+            | jq -r '.artifacts[] | select(.name=="github-pages") | .id' 2>/dev/null || true); do
+            curl -s -X DELETE -H "Authorization: Bearer ${{ github.token }}" \
+              "https://api.github.com/repos/${{ github.repository }}/actions/artifacts/$id" -o /dev/null || true
+            echo "deleted artifact $id"
+          done
+
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
+
+      # artifact 元数据有可见性延迟，刚上传完立刻 deploy 可能查不到（Found 0 artifacts）
+      - name: 等待 artifact 元数据可见
+        run: sleep 15
 
   deploy:
     needs: build
