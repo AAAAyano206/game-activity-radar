@@ -1,6 +1,78 @@
 {
-  "generatedAt": "2026-12-13T03:46:25.216Z",
+  "generatedAt": "2026-12-13T20:47:32.980Z",
   "games": {
+    "wuwa": [
+      {
+        "id": "wuwa:5779:6",
+        "game": "wuwa",
+        "name": "【终焉矩阵】第二周期「险境强袭」",
+        "kind": "event",
+        "start": "2026-11-12T10:00:00+08:00",
+        "end": "2026-12-22T03:59:00+08:00",
+        "source": "https://mc.kurogames.com/main/news/detail/5779",
+        "rawTitle": "「旧梦凋零的百合」3.8版本内容说明"
+      },
+      {
+        "id": "wuwa:5779:4",
+        "game": "wuwa",
+        "name": "昔梦赠礼 七日签到活动",
+        "kind": "event",
+        "start": "2026-11-12T11:00:00+08:00",
+        "end": "2026-12-21T03:59:00+08:00",
+        "source": "https://mc.kurogames.com/main/news/detail/5779",
+        "rawTitle": "「旧梦凋零的百合」3.8版本内容说明"
+      },
+      {
+        "id": "wuwa:5779:0",
+        "game": "wuwa",
+        "name": "第二索拉：未名之梦 休闲活动",
+        "kind": "event",
+        "start": "2026-11-12T11:00:00+08:00",
+        "end": "2026-12-21T11:59:00+08:00",
+        "source": "https://mc.kurogames.com/main/news/detail/5779",
+        "rawTitle": "「旧梦凋零的百合」3.8版本内容说明"
+      },
+      {
+        "id": "wuwa:5779:1",
+        "game": "wuwa",
+        "name": "拉海洛方块・逆转 休闲活动",
+        "kind": "event",
+        "start": "2026-11-19T04:00:00+08:00",
+        "end": "2026-12-03T03:59:00+08:00",
+        "source": "https://mc.kurogames.com/main/news/detail/5779",
+        "rawTitle": "「旧梦凋零的百合」3.8版本内容说明"
+      },
+      {
+        "id": "wuwa:5779:2",
+        "game": "wuwa",
+        "name": "呜呜企划・整备 限时委托活动",
+        "kind": "event",
+        "start": "2026-12-03T10:00:00+08:00",
+        "end": "2026-12-17T03:59:00+08:00",
+        "source": "https://mc.kurogames.com/main/news/detail/5779",
+        "rawTitle": "「旧梦凋零的百合」3.8版本内容说明"
+      },
+      {
+        "id": "wuwa:5779:3",
+        "game": "wuwa",
+        "name": "梦野寻奇 战斗活动",
+        "kind": "event",
+        "start": "2026-12-03T10:00:00+08:00",
+        "end": "2026-12-21T03:59:00+08:00",
+        "source": "https://mc.kurogames.com/main/news/detail/5779",
+        "rawTitle": "「旧梦凋零的百合」3.8版本内容说明"
+      },
+      {
+        "id": "wuwa:5779:5",
+        "game": "wuwa",
+        "name": "风之所向 限时签到活动",
+        "kind": "event",
+        "start": "2026-12-07T04:00:00+08:00",
+        "end": "2026-12-21T03:59:00+08:00",
+        "source": "https://mc.kurogames.com/main/news/detail/5779",
+        "rawTitle": "「旧梦凋零的百合」3.8版本内容说明"
+      }
+    ],
     "arknights": [
       {
         "id": "arknights:4916",
@@ -133,78 +205,6 @@
         "end": "2026-12-23T11:59:00+08:00",
         "source": "https://endfield.hypergryph.com/news/8535",
         "rawTitle": "「锻砧、行囊与蜜糖」特许寻访说明"
-      }
-    ],
-    "wuwa": [
-      {
-        "id": "wuwa:5779:6",
-        "game": "wuwa",
-        "name": "【终焉矩阵】第二周期「险境强袭」",
-        "kind": "event",
-        "start": "2026-11-12T10:00:00+08:00",
-        "end": "2026-12-22T03:59:00+08:00",
-        "source": "https://mc.kurogames.com/main/news/detail/5779",
-        "rawTitle": "「旧梦凋零的百合」3.8版本内容说明"
-      },
-      {
-        "id": "wuwa:5779:4",
-        "game": "wuwa",
-        "name": "昔梦赠礼 七日签到活动",
-        "kind": "event",
-        "start": "2026-11-12T11:00:00+08:00",
-        "end": "2026-12-21T03:59:00+08:00",
-        "source": "https://mc.kurogames.com/main/news/detail/5779",
-        "rawTitle": "「旧梦凋零的百合」3.8版本内容说明"
-      },
-      {
-        "id": "wuwa:5779:0",
-        "game": "wuwa",
-        "name": "第二索拉：未名之梦 休闲活动",
-        "kind": "event",
-        "start": "2026-11-12T11:00:00+08:00",
-        "end": "2026-12-21T11:59:00+08:00",
-        "source": "https://mc.kurogames.com/main/news/detail/5779",
-        "rawTitle": "「旧梦凋零的百合」3.8版本内容说明"
-      },
-      {
-        "id": "wuwa:5779:1",
-        "game": "wuwa",
-        "name": "拉海洛方块・逆转 休闲活动",
-        "kind": "event",
-        "start": "2026-11-19T04:00:00+08:00",
-        "end": "2026-12-03T03:59:00+08:00",
-        "source": "https://mc.kurogames.com/main/news/detail/5779",
-        "rawTitle": "「旧梦凋零的百合」3.8版本内容说明"
-      },
-      {
-        "id": "wuwa:5779:2",
-        "game": "wuwa",
-        "name": "呜呜企划・整备 限时委托活动",
-        "kind": "event",
-        "start": "2026-12-03T10:00:00+08:00",
-        "end": "2026-12-17T03:59:00+08:00",
-        "source": "https://mc.kurogames.com/main/news/detail/5779",
-        "rawTitle": "「旧梦凋零的百合」3.8版本内容说明"
-      },
-      {
-        "id": "wuwa:5779:3",
-        "game": "wuwa",
-        "name": "梦野寻奇 战斗活动",
-        "kind": "event",
-        "start": "2026-12-03T10:00:00+08:00",
-        "end": "2026-12-21T03:59:00+08:00",
-        "source": "https://mc.kurogames.com/main/news/detail/5779",
-        "rawTitle": "「旧梦凋零的百合」3.8版本内容说明"
-      },
-      {
-        "id": "wuwa:5779:5",
-        "game": "wuwa",
-        "name": "风之所向 限时签到活动",
-        "kind": "event",
-        "start": "2026-12-07T04:00:00+08:00",
-        "end": "2026-12-21T03:59:00+08:00",
-        "source": "https://mc.kurogames.com/main/news/detail/5779",
-        "rawTitle": "「旧梦凋零的百合」3.8版本内容说明"
       }
     ],
     "genshin": [
@@ -559,41 +559,40 @@
     ]
   },
   "status": {
+    "wuwa": {
+      "game": "wuwa",
+      "ok": true,
+      "fetchedAt": "2026-12-13T20:47:32.980Z",
+      "count": 7
+    },
     "arknights": {
       "game": "arknights",
       "ok": true,
-      "fetchedAt": "2026-12-13T03:46:25.216Z",
+      "fetchedAt": "2026-12-13T20:47:32.980Z",
       "count": 7
     },
     "endfield": {
       "game": "endfield",
       "ok": true,
-      "fetchedAt": "2026-12-13T03:46:25.216Z",
+      "fetchedAt": "2026-12-13T20:47:32.980Z",
       "count": 5
-    },
-    "wuwa": {
-      "game": "wuwa",
-      "ok": false,
-      "fetchedAt": "2026-12-13T03:46:25.216Z",
-      "error": "fetch failed（cause: Connect Timeout Error (attempted addresses: 113.215.247.139:443, 113.215.247.144:443, 113.215.247.145:443, 113.215.247.143:443, 113.215.247.141:443, 113.215.247.140:443, 113.215.247.142:443, 113.215.247.138:443, timeout: 10000ms)）",
-      "count": 7
     },
     "genshin": {
       "game": "genshin",
       "ok": true,
-      "fetchedAt": "2026-12-13T03:46:25.216Z",
+      "fetchedAt": "2026-12-13T20:47:32.980Z",
       "count": 9
     },
     "hsr": {
       "game": "hsr",
       "ok": true,
-      "fetchedAt": "2026-12-13T03:46:25.216Z",
+      "fetchedAt": "2026-12-13T20:47:32.980Z",
       "count": 8
     },
     "zzz": {
       "game": "zzz",
       "ok": true,
-      "fetchedAt": "2026-12-13T03:46:25.216Z",
+      "fetchedAt": "2026-12-13T20:47:32.980Z",
       "count": 17
     }
   }
