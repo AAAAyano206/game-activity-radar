@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T20:59:52.372Z",
+  "generatedAt": "2026-12-21T03:40:47.480Z",
   "games": {
     "wuwa": [
       {
@@ -151,6 +151,59 @@
         "guide": "活动期间将开放「未许之地」活动关卡，玩家可通过活动关卡作战、完成相关活动任务以及活动商店获取相关活动奖励",
         "source": "https://ak.hypergryph.com/news/4912",
         "rawTitle": "[活动预告]SideStory「未许之地」复刻即将开启"
+      }
+    ],
+    "endfield": [
+      {
+        "id": "endfield:5979",
+        "game": "endfield",
+        "name": "「穿越甚大蘑境与你相逢」版本更新",
+        "kind": "version",
+        "start": "2026-11-25T06:00:00+08:00",
+        "end": "2026-11-25T12:00:00+08:00",
+        "guide": "完成支线任务「蜜饼是我的祈愿」，可获得【嵌晶玉】×600、【初级认知载体】等奖励。",
+        "source": "https://endfield.hypergryph.com/news/5979",
+        "rawTitle": "「穿越甚大蘑境与你相逢」版本更新说明"
+      },
+      {
+        "id": "endfield:6083",
+        "game": "endfield",
+        "name": "「恣游申领」限时特卖",
+        "kind": "banner",
+        "start": "2026-11-25T12:00:00+08:00",
+        "end": null,
+        "source": "https://endfield.hypergryph.com/news/6083",
+        "rawTitle": "「恣游申领」限时特卖说明"
+      },
+      {
+        "id": "endfield:7201",
+        "game": "endfield",
+        "name": "「致每一个飘游之愿」重构寻访1与「飘行申领」重构申领1开放",
+        "kind": "banner",
+        "start": "2026-11-25T12:00:00+08:00",
+        "end": "2026-12-16T11:59:00+08:00",
+        "source": "https://endfield.hypergryph.com/news/7201",
+        "rawTitle": "「致每一个飘游之愿」重构寻访1与「飘行申领」重构申领1开放"
+      },
+      {
+        "id": "endfield:8535",
+        "game": "endfield",
+        "name": "「锻砧、行囊与蜜糖」特许寻访",
+        "kind": "banner",
+        "start": "2026-11-25T12:00:00+08:00",
+        "end": "2026-12-23T11:59:00+08:00",
+        "source": "https://endfield.hypergryph.com/news/8535",
+        "rawTitle": "「锻砧、行囊与蜜糖」特许寻访说明"
+      },
+      {
+        "id": "endfield:7200",
+        "game": "endfield",
+        "name": "「绯红瑰宝」重构寻访1与「赤獠申领」重构申领1开放",
+        "kind": "banner",
+        "start": "2026-12-16T12:00:00+08:00",
+        "end": null,
+        "source": "https://endfield.hypergryph.com/news/7200",
+        "rawTitle": "「绯红瑰宝」重构寻访1与「赤獠申领」重构申领1开放"
       }
     ],
     "zzz": [
@@ -583,96 +636,44 @@
         "source": "https://www.miyoushe.com/sr/article/80384904",
         "rawTitle": "4.8版本「无名勋礼」更新"
       }
-    ],
-    "endfield": [
-      {
-        "id": "endfield:6083",
-        "game": "endfield",
-        "name": "「恣游申领」限时特卖",
-        "kind": "banner",
-        "start": "2026-11-25T00:00:00+08:00",
-        "end": null,
-        "source": "https://endfield.hypergryph.com/news/6083",
-        "rawTitle": "「恣游申领」限时特卖说明"
-      },
-      {
-        "id": "endfield:7201",
-        "game": "endfield",
-        "name": "「致每一个飘游之愿」重构寻访1与「飘行申领」重构申领1开放",
-        "kind": "banner",
-        "start": "2026-11-25T00:00:00+08:00",
-        "end": "2026-12-16T11:59:00+08:00",
-        "source": "https://endfield.hypergryph.com/news/7201",
-        "rawTitle": "「致每一个飘游之愿」重构寻访1与「飘行申领」重构申领1开放"
-      },
-      {
-        "id": "endfield:8535",
-        "game": "endfield",
-        "name": "「锻砧、行囊与蜜糖」特许寻访",
-        "kind": "banner",
-        "start": "2026-11-25T00:00:00+08:00",
-        "end": "2026-12-23T11:59:00+08:00",
-        "source": "https://endfield.hypergryph.com/news/8535",
-        "rawTitle": "「锻砧、行囊与蜜糖」特许寻访说明"
-      },
-      {
-        "id": "endfield:5979",
-        "game": "endfield",
-        "name": "「穿越甚大蘑境与你相逢」版本更新",
-        "kind": "version",
-        "start": "2026-11-25T06:00:00+08:00",
-        "end": "2026-11-25T00:00:00+08:00",
-        "source": "https://endfield.hypergryph.com/news/5979",
-        "rawTitle": "「穿越甚大蘑境与你相逢」版本更新说明"
-      },
-      {
-        "id": "endfield:7200",
-        "game": "endfield",
-        "name": "「绯红瑰宝」重构寻访1与「赤獠申领」重构申领1开放",
-        "kind": "banner",
-        "start": "2026-12-16T12:00:00+08:00",
-        "end": null,
-        "source": "https://endfield.hypergryph.com/news/7200",
-        "rawTitle": "「绯红瑰宝」重构寻访1与「赤獠申领」重构申领1开放"
-      }
     ]
   },
   "status": {
     "wuwa": {
       "game": "wuwa",
       "ok": true,
-      "fetchedAt": "2026-12-20T20:59:52.372Z",
+      "fetchedAt": "2026-12-21T03:40:47.480Z",
       "count": 8
     },
     "arknights": {
       "game": "arknights",
       "ok": true,
-      "fetchedAt": "2026-12-20T20:59:52.372Z",
+      "fetchedAt": "2026-12-21T03:40:47.480Z",
       "count": 6
+    },
+    "endfield": {
+      "game": "endfield",
+      "ok": true,
+      "fetchedAt": "2026-12-21T03:40:47.480Z",
+      "count": 5
     },
     "zzz": {
       "game": "zzz",
       "ok": true,
-      "fetchedAt": "2026-12-20T20:59:52.372Z",
+      "fetchedAt": "2026-12-21T03:40:47.480Z",
       "count": 18
     },
     "genshin": {
       "game": "genshin",
       "ok": true,
-      "fetchedAt": "2026-12-20T20:59:52.372Z",
+      "fetchedAt": "2026-12-21T03:40:47.480Z",
       "count": 15
     },
     "hsr": {
       "game": "hsr",
       "ok": true,
-      "fetchedAt": "2026-12-20T20:59:52.372Z",
+      "fetchedAt": "2026-12-21T03:40:47.480Z",
       "count": 9
-    },
-    "endfield": {
-      "game": "endfield",
-      "ok": true,
-      "fetchedAt": "2026-12-20T20:59:52.372Z",
-      "count": 5
     }
   }
 }
