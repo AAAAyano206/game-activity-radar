@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T04:37:23.416Z",
+  "generatedAt": "2026-12-24T13:06:26.606Z",
   "games": {
     "arknights": [
       {
@@ -638,16 +638,6 @@
         "rawTitle": "「灵圣纪行」活动说明"
       },
       {
-        "id": "genshin:79312623",
-        "game": "genshin",
-        "name": "7.2版本活动祈愿预告第一期",
-        "kind": "banner",
-        "start": "2026-11-04T06:00:00+08:00",
-        "end": "2026-11-24T17:59:00+08:00",
-        "source": "https://www.miyoushe.com/ys/article/79312623",
-        "rawTitle": "7.2版本活动祈愿预告第一期"
-      },
-      {
         "id": "genshin:79448861",
         "game": "genshin",
         "name": "「幽境危战」活动：紊乱地脉挑战",
@@ -794,39 +784,39 @@
     "arknights": {
       "game": "arknights",
       "ok": true,
-      "fetchedAt": "2026-12-24T04:37:23.416Z",
+      "fetchedAt": "2026-12-24T13:06:26.606Z",
       "count": 8
     },
     "wuwa": {
       "game": "wuwa",
       "ok": false,
-      "fetchedAt": "2026-12-24T04:37:23.416Z",
-      "error": "fetch failed（cause: Connect Timeout Error (attempted addresses: 124.14.23.17:443, 124.14.23.16:443, 124.14.23.21:443, 124.14.23.22:443, 124.14.23.19:443, 124.14.23.18:443, 124.14.23.15:443, 124.14.23.20:443, timeout: 10000ms)）",
+      "fetchedAt": "2026-12-24T13:06:26.606Z",
+      "error": "fetch failed（cause: Connect Timeout Error (attempted addresses: 103.43.210.196:443, 103.43.210.193:443, 103.43.210.195:443, 103.43.210.191:443, 103.43.210.192:443, 103.43.210.198:443, 103.43.210.194:443, 103.43.210.197:443, timeout: 10000ms)）",
       "count": 14
     },
     "endfield": {
       "game": "endfield",
       "ok": true,
-      "fetchedAt": "2026-12-24T04:37:23.416Z",
+      "fetchedAt": "2026-12-24T13:06:26.606Z",
       "count": 6
     },
     "hsr": {
       "game": "hsr",
       "ok": true,
-      "fetchedAt": "2026-12-24T04:37:23.416Z",
+      "fetchedAt": "2026-12-24T13:06:26.606Z",
       "count": 13
     },
     "zzz": {
       "game": "zzz",
       "ok": true,
-      "fetchedAt": "2026-12-24T04:37:23.416Z",
+      "fetchedAt": "2026-12-24T13:06:26.606Z",
       "count": 19
     },
     "genshin": {
       "game": "genshin",
       "ok": true,
-      "fetchedAt": "2026-12-24T04:37:23.416Z",
-      "count": 16
+      "fetchedAt": "2026-12-24T13:06:26.606Z",
+      "count": 15
     }
   }
 }
