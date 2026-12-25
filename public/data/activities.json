@@ -1,139 +1,6 @@
 {
-  "generatedAt": "2026-12-25T04:17:35.159Z",
+  "generatedAt": "2026-12-25T12:57:14.748Z",
   "games": {
-    "arknights": [
-      {
-        "id": "arknights:2808",
-        "game": "arknights",
-        "name": "SideStory「雪山降临1101」复刻即将开启",
-        "kind": "event",
-        "start": "2026-11-22T04:00:00+08:00",
-        "end": "2026-12-06T03:59:00+08:00",
-        "reward": "应急救援包（使用后随机获得指定养成素材）、高级养成素材、龙门币、作战记录等",
-        "guide": "活动期间将开放「雪山降临1101」活动关卡，玩家可通过活动关卡作战、喀兰贸易技术研发部、活动任务及活动商店兑换获取相关活动奖励",
-        "source": "https://ak.hypergryph.com/news/2808",
-        "rawTitle": "[活动预告]SideStory「雪山降临1101」复刻即将开启"
-      },
-      {
-        "id": "arknights:6239",
-        "game": "arknights",
-        "name": "12月02日06:00版本更新停机维护公告",
-        "kind": "version",
-        "start": "2026-12-02T06:00:00+08:00",
-        "end": "2026-12-02T12:00:00+08:00",
-        "source": "https://ak.hypergryph.com/news/6239",
-        "rawTitle": "[明日方舟]12月02日06:00版本更新停机维护公告"
-      },
-      {
-        "id": "arknights:8560",
-        "game": "arknights",
-        "name": "「星星不愿入睡」创作征集活动开启",
-        "kind": "event",
-        "start": "2026-12-02T12:00:00+08:00",
-        "end": "2027-01-04T23:59:00+08:00",
-        "source": "https://ak.hypergryph.com/news/8560",
-        "rawTitle": "「星星不愿入睡」创作征集活动开启"
-      },
-      {
-        "id": "arknights:4913",
-        "game": "arknights",
-        "name": "SideStory「星星不愿入睡」限时活动即将开启",
-        "kind": "event",
-        "start": "2026-12-02T12:00:00+08:00",
-        "end": "2026-12-23T03:59:00+08:00",
-        "reward": "活动干员【★★★★★：初旬】、【梦途休憩小屋】家具（部分）、模组养成材料、「小仙女的赠礼」等",
-        "guide": "活动期间将开放「星星不愿入睡」活动关卡，玩家可通过活动关卡作战、完成相关活动任务以及活动商店获取相关活动奖励",
-        "source": "https://ak.hypergryph.com/news/4913",
-        "rawTitle": "[活动预告]SideStory「星星不愿入睡」限时活动即将开启"
-      },
-      {
-        "id": "arknights:4912",
-        "game": "arknights",
-        "name": "SideStory「未许之地」复刻即将开启",
-        "kind": "event",
-        "start": "2026-12-16T04:00:00+08:00",
-        "end": "2026-12-30T03:59:00+08:00",
-        "reward": "活动干员【★★★★★：天空盒】、【天空生活体验舱】家具（部分）、模组养成材料、「天空氧气瓶」等",
-        "guide": "活动期间将开放「未许之地」活动关卡，玩家可通过活动关卡作战、完成相关活动任务以及活动商店获取相关活动奖励",
-        "source": "https://ak.hypergryph.com/news/4912",
-        "rawTitle": "[活动预告]SideStory「未许之地」复刻即将开启"
-      },
-      {
-        "id": "arknights:0782",
-        "game": "arknights",
-        "name": "「玲珑心愿」纪念活动即将开启",
-        "kind": "event",
-        "start": "2026-12-23T20:30:00+08:00",
-        "end": "2027-01-02T03:59:00+08:00",
-        "guide": "活动期间内，全平台PV播放量达到特定值可解锁特辑/吉时溶月、可交互家具、兔兔礼品盒（使用后随机获得指定养成素材）、作战记录等奖励",
-        "source": "https://ak.hypergryph.com/news/0782",
-        "rawTitle": "[活动预告]「玲珑心愿」纪念活动即将开启"
-      },
-      {
-        "id": "arknights:7359",
-        "game": "arknights",
-        "name": "跨年纪念限时活动即将开启",
-        "kind": "event",
-        "start": "2026-12-30T04:00:00+08:00",
-        "end": "2027-01-09T03:59:00+08:00",
-        "guide": "活动期间内，玩家累计签到7日可获得纪念家具、应急理智浓缩液、合成玉等活动奖励",
-        "source": "https://ak.hypergryph.com/news/7359",
-        "rawTitle": "[活动预告]跨年纪念限时活动即将开启"
-      },
-      {
-        "id": "arknights:9670",
-        "game": "arknights",
-        "name": "[跨年欢庆寻访]【跨年欢庆·同心】限时寻访即将开启",
-        "kind": "banner",
-        "start": "2027-01-01T00:00:00+08:00",
-        "end": "2027-01-15T03:59:00+08:00",
-        "guide": "活动期间【跨年欢庆·同心】限时寻访开启，该寻访中首次招募到的六星干员必定为开服起至【现实之上六百米】期间标准寻访中未获得过的六星干员之一：",
-        "source": "https://ak.hypergryph.com/news/9670",
-        "rawTitle": "[跨年欢庆寻访]【跨年欢庆·同心】限时寻访即将开启"
-      }
-    ],
-    "endfield": [
-      {
-        "id": "endfield:7201",
-        "game": "endfield",
-        "name": "「致每一个飘游之愿」重构寻访1与「飘行申领」重构申领1开放",
-        "kind": "banner",
-        "start": "2026-11-25T12:00:00+08:00",
-        "end": "2026-12-16T11:59:00+08:00",
-        "source": "https://endfield.hypergryph.com/news/7201",
-        "rawTitle": "「致每一个飘游之愿」重构寻访1与「飘行申领」重构申领1开放"
-      },
-      {
-        "id": "endfield:8535",
-        "game": "endfield",
-        "name": "「锻砧、行囊与蜜糖」特许寻访",
-        "kind": "banner",
-        "start": "2026-11-25T12:00:00+08:00",
-        "end": "2026-12-23T11:59:00+08:00",
-        "source": "https://endfield.hypergryph.com/news/8535",
-        "rawTitle": "「锻砧、行囊与蜜糖」特许寻访说明"
-      },
-      {
-        "id": "endfield:7200",
-        "game": "endfield",
-        "name": "「绯红瑰宝」重构寻访1与「赤獠申领」重构申领1开放",
-        "kind": "banner",
-        "start": "2026-12-16T12:00:00+08:00",
-        "end": null,
-        "source": "https://endfield.hypergryph.com/news/7200",
-        "rawTitle": "「绯红瑰宝」重构寻访1与「赤獠申领」重构申领1开放"
-      },
-      {
-        "id": "endfield:5977",
-        "game": "endfield",
-        "name": "「分拣吧！管礼员」趣味活动",
-        "kind": "event",
-        "start": "2026-12-23T12:00:00+08:00",
-        "end": null,
-        "source": "https://endfield.hypergryph.com/news/5977",
-        "rawTitle": "「分拣吧！管礼员」趣味活动说明"
-      }
-    ],
     "wuwa": [
       {
         "id": "wuwa:5779:6",
@@ -274,6 +141,301 @@
         "end": "2027-02-01T03:59:00+08:00",
         "source": "https://mc.kurogames.com/main/news/detail/6045",
         "rawTitle": "「归于暮乡的旧痂」4.0版本内容说明"
+      }
+    ],
+    "arknights": [
+      {
+        "id": "arknights:2808",
+        "game": "arknights",
+        "name": "SideStory「雪山降临1101」复刻即将开启",
+        "kind": "event",
+        "start": "2026-11-22T04:00:00+08:00",
+        "end": "2026-12-06T03:59:00+08:00",
+        "reward": "应急救援包（使用后随机获得指定养成素材）、高级养成素材、龙门币、作战记录等",
+        "guide": "活动期间将开放「雪山降临1101」活动关卡，玩家可通过活动关卡作战、喀兰贸易技术研发部、活动任务及活动商店兑换获取相关活动奖励",
+        "source": "https://ak.hypergryph.com/news/2808",
+        "rawTitle": "[活动预告]SideStory「雪山降临1101」复刻即将开启"
+      },
+      {
+        "id": "arknights:6239",
+        "game": "arknights",
+        "name": "12月02日06:00版本更新停机维护公告",
+        "kind": "version",
+        "start": "2026-12-02T06:00:00+08:00",
+        "end": "2026-12-02T12:00:00+08:00",
+        "source": "https://ak.hypergryph.com/news/6239",
+        "rawTitle": "[明日方舟]12月02日06:00版本更新停机维护公告"
+      },
+      {
+        "id": "arknights:8560",
+        "game": "arknights",
+        "name": "「星星不愿入睡」创作征集活动开启",
+        "kind": "event",
+        "start": "2026-12-02T12:00:00+08:00",
+        "end": "2027-01-04T23:59:00+08:00",
+        "source": "https://ak.hypergryph.com/news/8560",
+        "rawTitle": "「星星不愿入睡」创作征集活动开启"
+      },
+      {
+        "id": "arknights:4913",
+        "game": "arknights",
+        "name": "SideStory「星星不愿入睡」限时活动即将开启",
+        "kind": "event",
+        "start": "2026-12-02T12:00:00+08:00",
+        "end": "2026-12-23T03:59:00+08:00",
+        "reward": "活动干员【★★★★★：初旬】、【梦途休憩小屋】家具（部分）、模组养成材料、「小仙女的赠礼」等",
+        "guide": "活动期间将开放「星星不愿入睡」活动关卡，玩家可通过活动关卡作战、完成相关活动任务以及活动商店获取相关活动奖励",
+        "source": "https://ak.hypergryph.com/news/4913",
+        "rawTitle": "[活动预告]SideStory「星星不愿入睡」限时活动即将开启"
+      },
+      {
+        "id": "arknights:4912",
+        "game": "arknights",
+        "name": "SideStory「未许之地」复刻即将开启",
+        "kind": "event",
+        "start": "2026-12-16T04:00:00+08:00",
+        "end": "2026-12-30T03:59:00+08:00",
+        "reward": "活动干员【★★★★★：天空盒】、【天空生活体验舱】家具（部分）、模组养成材料、「天空氧气瓶」等",
+        "guide": "活动期间将开放「未许之地」活动关卡，玩家可通过活动关卡作战、完成相关活动任务以及活动商店获取相关活动奖励",
+        "source": "https://ak.hypergryph.com/news/4912",
+        "rawTitle": "[活动预告]SideStory「未许之地」复刻即将开启"
+      },
+      {
+        "id": "arknights:0782",
+        "game": "arknights",
+        "name": "「玲珑心愿」纪念活动即将开启",
+        "kind": "event",
+        "start": "2026-12-23T20:30:00+08:00",
+        "end": "2027-01-02T03:59:00+08:00",
+        "guide": "活动期间内，全平台PV播放量达到特定值可解锁特辑/吉时溶月、可交互家具、兔兔礼品盒（使用后随机获得指定养成素材）、作战记录等奖励",
+        "source": "https://ak.hypergryph.com/news/0782",
+        "rawTitle": "[活动预告]「玲珑心愿」纪念活动即将开启"
+      },
+      {
+        "id": "arknights:7359",
+        "game": "arknights",
+        "name": "跨年纪念限时活动即将开启",
+        "kind": "event",
+        "start": "2026-12-30T04:00:00+08:00",
+        "end": "2027-01-09T03:59:00+08:00",
+        "guide": "活动期间内，玩家累计签到7日可获得纪念家具、应急理智浓缩液、合成玉等活动奖励",
+        "source": "https://ak.hypergryph.com/news/7359",
+        "rawTitle": "[活动预告]跨年纪念限时活动即将开启"
+      },
+      {
+        "id": "arknights:9670",
+        "game": "arknights",
+        "name": "[跨年欢庆寻访]【跨年欢庆·同心】限时寻访即将开启",
+        "kind": "banner",
+        "start": "2027-01-01T00:00:00+08:00",
+        "end": "2027-01-15T03:59:00+08:00",
+        "guide": "活动期间【跨年欢庆·同心】限时寻访开启，该寻访中首次招募到的六星干员必定为开服起至【现实之上六百米】期间标准寻访中未获得过的六星干员之一：",
+        "source": "https://ak.hypergryph.com/news/9670",
+        "rawTitle": "[跨年欢庆寻访]【跨年欢庆·同心】限时寻访即将开启"
+      }
+    ],
+    "zzz": [
+      {
+        "id": "zzz:47142288",
+        "game": "zzz",
+        "name": "「全新放送」活动说明",
+        "kind": "event",
+        "start": "2026-10-20T14:15:00+08:00",
+        "end": "2026-12-01T03:59:00+08:00",
+        "source": "https://www.miyoushe.com/zzz/article/47142288",
+        "rawTitle": "「全新放送」活动说明"
+      },
+      {
+        "id": "zzz:47149468",
+        "game": "zzz",
+        "name": "3.3版本「重返天空的旅程」更新公告",
+        "kind": "version",
+        "start": "2026-10-21T06:00:00+08:00",
+        "end": "2026-12-02T06:00:00+08:00",
+        "source": "https://www.miyoushe.com/zzz/article/47149468",
+        "rawTitle": "3.3版本「重返天空的旅程」更新公告"
+      },
+      {
+        "id": "zzz:47142378",
+        "game": "zzz",
+        "name": "「怪奇诡屋惊魂记」活动说明",
+        "kind": "event",
+        "start": "2026-10-22T10:00:00+08:00",
+        "end": "2026-11-30T03:59:00+08:00",
+        "source": "https://www.miyoushe.com/zzz/article/47142378",
+        "rawTitle": "「怪奇诡屋惊魂记」活动说明"
+      },
+      {
+        "id": "zzz:79450962",
+        "game": "zzz",
+        "name": "「『嗯呢』从天降」活动说明",
+        "kind": "event",
+        "start": "2026-11-11T10:00:00+08:00",
+        "end": "2026-12-01T03:59:00+08:00",
+        "source": "https://www.miyoushe.com/zzz/article/79450962",
+        "rawTitle": "「『嗯呢』从天降」活动说明"
+      },
+      {
+        "id": "zzz:79450779",
+        "game": "zzz",
+        "name": "「跛脚乌鸦奇踪记」活动说明",
+        "kind": "event",
+        "start": "2026-11-11T10:00:00+08:00",
+        "end": "2026-11-30T03:59:00+08:00",
+        "source": "https://www.miyoushe.com/zzz/article/79450779",
+        "rawTitle": "「跛脚乌鸦奇踪记」活动说明"
+      },
+      {
+        "id": "zzz:79539085",
+        "game": "zzz",
+        "name": "「修复吧！漂流画集」活动说明",
+        "kind": "event",
+        "start": "2026-11-16T10:00:00+08:00",
+        "end": "2026-11-30T03:59:00+08:00",
+        "source": "https://www.miyoushe.com/zzz/article/79539085",
+        "rawTitle": "「修复吧！漂流画集」活动说明"
+      },
+      {
+        "id": "zzz:79731485",
+        "game": "zzz",
+        "name": "「数据悬赏-实战模拟」活动说明",
+        "kind": "event",
+        "start": "2026-11-25T04:00:00+08:00",
+        "end": "2026-11-30T03:59:00+08:00",
+        "source": "https://www.miyoushe.com/zzz/article/79731485",
+        "rawTitle": "「数据悬赏-实战模拟」活动说明"
+      },
+      {
+        "id": "zzz:79857567",
+        "game": "zzz",
+        "name": "「点映返礼」活动说明",
+        "kind": "event",
+        "start": "2026-11-30T14:00:00+08:00",
+        "end": "2027-01-13T05:59:00+08:00",
+        "reward": "奖励 • 累计获取15000纪念票根：挽昼主题动态壁纸[静候驰骋]、挽昼主题导览套件[「闪光三重奏」·主题]&[「闪光三重奏」·挂坠]、活动专属动态名片[未眠之昼] ※ 活动进度达到指定档位后，绳匠需在活动页面点击领取奖励。 ※ 请绳匠在3",
+        "source": "https://www.miyoushe.com/zzz/article/79857567",
+        "rawTitle": "「点映返礼」活动说明"
+      },
+      {
+        "id": "zzz:79862093",
+        "game": "zzz",
+        "name": "「戏梦不知归处」活动说明",
+        "kind": "event",
+        "start": "2026-11-30T19:30:00+08:00",
+        "end": "2027-01-12T03:59:00+08:00",
+        "source": "https://www.miyoushe.com/zzz/article/79862093",
+        "rawTitle": "「戏梦不知归处」活动说明"
+      },
+      {
+        "id": "zzz:79880298",
+        "game": "zzz",
+        "name": "新歌活动丨《绝区零》音乐平台活动现已开启",
+        "kind": "event",
+        "start": "2026-12-01T12:00:00+08:00",
+        "end": "2026-12-14T23:59:00+08:00",
+        "reward": "活动奖励 QQ音乐：20菲林礼包（限量10万份，先到先得） 酷狗音乐：20菲林礼包（限量10万份，先到先得） ▼ 温馨提示 绳匠的邮箱和兑换码功能会在序章【生意×诡异×道义】期间解锁，且绳网等级 ≥ 5级，方可激活道具礼包，且每个UID限领",
+        "source": "https://www.miyoushe.com/zzz/article/79880298",
+        "rawTitle": "新歌活动丨《绝区零》音乐平台活动现已开启"
+      },
+      {
+        "id": "zzz:79887210",
+        "game": "zzz",
+        "name": "「全新放送」活动说明",
+        "kind": "event",
+        "start": "2026-12-02T06:00:00+08:00",
+        "end": "2027-01-12T03:59:00+08:00",
+        "source": "https://www.miyoushe.com/zzz/article/79887210",
+        "rawTitle": "「全新放送」活动说明"
+      },
+      {
+        "id": "zzz:79887994",
+        "game": "zzz",
+        "name": "「潜能预演·惊雷飞羽」活动说明",
+        "kind": "event",
+        "start": "2026-12-02T06:00:00+08:00",
+        "end": "2027-01-13T05:59:00+08:00",
+        "source": "https://www.miyoushe.com/zzz/article/79887994",
+        "rawTitle": "「潜能预演·惊雷飞羽」活动说明"
+      },
+      {
+        "id": "zzz:79886909",
+        "game": "zzz",
+        "name": "「特别访客」活动说明",
+        "kind": "event",
+        "start": "2026-12-02T06:00:00+08:00",
+        "end": "2027-02-24T05:59:00+08:00",
+        "source": "https://www.miyoushe.com/zzz/article/79886909",
+        "rawTitle": "「特别访客」活动说明"
+      },
+      {
+        "id": "zzz:79904838",
+        "game": "zzz",
+        "name": "3.4版本「长日终尽」更新公告",
+        "kind": "version",
+        "start": "2026-12-02T06:00:00+08:00",
+        "end": "2027-01-13T06:00:00+08:00",
+        "source": "https://www.miyoushe.com/zzz/article/79904838",
+        "rawTitle": "3.4版本「长日终尽」更新公告"
+      },
+      {
+        "id": "zzz:79855979",
+        "game": "zzz",
+        "name": "3.4版本限时频段",
+        "kind": "banner",
+        "start": "2026-12-02T06:00:00+08:00",
+        "end": "2027-01-12T14:59:00+08:00",
+        "source": "https://www.miyoushe.com/zzz/article/79855979",
+        "rawTitle": "3.4版本限时频段"
+      },
+      {
+        "id": "zzz:80088728",
+        "game": "zzz",
+        "name": "「畅所欲言茶话会!」活动说明",
+        "kind": "event",
+        "start": "2026-12-09T10:00:00+08:00",
+        "end": "2027-01-04T03:59:00+08:00",
+        "source": "https://www.miyoushe.com/zzz/article/80088728",
+        "rawTitle": "「畅所欲言茶话会!」活动说明"
+      },
+      {
+        "id": "zzz:80173379",
+        "game": "zzz",
+        "name": "「先遣赏金-区域巡防」活动说明",
+        "kind": "event",
+        "start": "2026-12-14T04:00:00+08:00",
+        "end": "2026-12-19T03:59:00+08:00",
+        "source": "https://www.miyoushe.com/zzz/article/80173379",
+        "rawTitle": "「先遣赏金-区域巡防」活动说明"
+      },
+      {
+        "id": "zzz:80247776",
+        "game": "zzz",
+        "name": "「心意不可思议！」活动说明",
+        "kind": "event",
+        "start": "2026-12-16T10:00:00+08:00",
+        "end": "2027-01-04T03:59:00+08:00",
+        "source": "https://www.miyoushe.com/zzz/article/80247776",
+        "rawTitle": "「心意不可思议！」活动说明"
+      },
+      {
+        "id": "zzz:80431255",
+        "game": "zzz",
+        "name": "「『嗯呢』从天降」活动说明",
+        "kind": "event",
+        "start": "2026-12-23T10:00:00+08:00",
+        "end": "2027-01-12T03:59:00+08:00",
+        "source": "https://www.miyoushe.com/zzz/article/80431255",
+        "rawTitle": "「『嗯呢』从天降」活动说明"
+      },
+      {
+        "id": "zzz:80431842",
+        "game": "zzz",
+        "name": "「满格音浪大作战」活动说明",
+        "kind": "event",
+        "start": "2026-12-23T10:00:00+08:00",
+        "end": "2027-01-12T03:59:00+08:00",
+        "source": "https://www.miyoushe.com/zzz/article/80431842",
+        "rawTitle": "「满格音浪大作战」活动说明"
       }
     ],
     "hsr": [
@@ -564,248 +726,85 @@
         "rawTitle": "「幽境危战」活动：紊乱地脉挑战"
       }
     ],
-    "zzz": [
+    "endfield": [
       {
-        "id": "zzz:47142288",
-        "game": "zzz",
-        "name": "「全新放送」活动说明",
-        "kind": "event",
-        "start": "2026-10-20T14:15:00+08:00",
-        "end": "2026-12-01T03:59:00+08:00",
-        "source": "https://www.miyoushe.com/zzz/article/47142288",
-        "rawTitle": "「全新放送」活动说明"
-      },
-      {
-        "id": "zzz:47149468",
-        "game": "zzz",
-        "name": "3.3版本「重返天空的旅程」更新公告",
-        "kind": "version",
-        "start": "2026-10-21T06:00:00+08:00",
-        "end": "2026-12-02T06:00:00+08:00",
-        "source": "https://www.miyoushe.com/zzz/article/47149468",
-        "rawTitle": "3.3版本「重返天空的旅程」更新公告"
-      },
-      {
-        "id": "zzz:47142378",
-        "game": "zzz",
-        "name": "「怪奇诡屋惊魂记」活动说明",
-        "kind": "event",
-        "start": "2026-10-22T10:00:00+08:00",
-        "end": "2026-11-30T03:59:00+08:00",
-        "source": "https://www.miyoushe.com/zzz/article/47142378",
-        "rawTitle": "「怪奇诡屋惊魂记」活动说明"
-      },
-      {
-        "id": "zzz:79450962",
-        "game": "zzz",
-        "name": "「『嗯呢』从天降」活动说明",
-        "kind": "event",
-        "start": "2026-11-11T10:00:00+08:00",
-        "end": "2026-12-01T03:59:00+08:00",
-        "source": "https://www.miyoushe.com/zzz/article/79450962",
-        "rawTitle": "「『嗯呢』从天降」活动说明"
-      },
-      {
-        "id": "zzz:79450779",
-        "game": "zzz",
-        "name": "「跛脚乌鸦奇踪记」活动说明",
-        "kind": "event",
-        "start": "2026-11-11T10:00:00+08:00",
-        "end": "2026-11-30T03:59:00+08:00",
-        "source": "https://www.miyoushe.com/zzz/article/79450779",
-        "rawTitle": "「跛脚乌鸦奇踪记」活动说明"
-      },
-      {
-        "id": "zzz:79539085",
-        "game": "zzz",
-        "name": "「修复吧！漂流画集」活动说明",
-        "kind": "event",
-        "start": "2026-11-16T10:00:00+08:00",
-        "end": "2026-11-30T03:59:00+08:00",
-        "source": "https://www.miyoushe.com/zzz/article/79539085",
-        "rawTitle": "「修复吧！漂流画集」活动说明"
-      },
-      {
-        "id": "zzz:79731485",
-        "game": "zzz",
-        "name": "「数据悬赏-实战模拟」活动说明",
-        "kind": "event",
-        "start": "2026-11-25T04:00:00+08:00",
-        "end": "2026-11-30T03:59:00+08:00",
-        "source": "https://www.miyoushe.com/zzz/article/79731485",
-        "rawTitle": "「数据悬赏-实战模拟」活动说明"
-      },
-      {
-        "id": "zzz:79857567",
-        "game": "zzz",
-        "name": "「点映返礼」活动说明",
-        "kind": "event",
-        "start": "2026-11-30T14:00:00+08:00",
-        "end": "2027-01-13T05:59:00+08:00",
-        "reward": "奖励 • 累计获取15000纪念票根：挽昼主题动态壁纸[静候驰骋]、挽昼主题导览套件[「闪光三重奏」·主题]&[「闪光三重奏」·挂坠]、活动专属动态名片[未眠之昼] ※ 活动进度达到指定档位后，绳匠需在活动页面点击领取奖励。 ※ 请绳匠在3",
-        "source": "https://www.miyoushe.com/zzz/article/79857567",
-        "rawTitle": "「点映返礼」活动说明"
-      },
-      {
-        "id": "zzz:79862093",
-        "game": "zzz",
-        "name": "「戏梦不知归处」活动说明",
-        "kind": "event",
-        "start": "2026-11-30T19:30:00+08:00",
-        "end": "2027-01-12T03:59:00+08:00",
-        "source": "https://www.miyoushe.com/zzz/article/79862093",
-        "rawTitle": "「戏梦不知归处」活动说明"
-      },
-      {
-        "id": "zzz:79880298",
-        "game": "zzz",
-        "name": "新歌活动丨《绝区零》音乐平台活动现已开启",
-        "kind": "event",
-        "start": "2026-12-01T12:00:00+08:00",
-        "end": "2026-12-14T23:59:00+08:00",
-        "reward": "活动奖励 QQ音乐：20菲林礼包（限量10万份，先到先得） 酷狗音乐：20菲林礼包（限量10万份，先到先得） ▼ 温馨提示 绳匠的邮箱和兑换码功能会在序章【生意×诡异×道义】期间解锁，且绳网等级 ≥ 5级，方可激活道具礼包，且每个UID限领",
-        "source": "https://www.miyoushe.com/zzz/article/79880298",
-        "rawTitle": "新歌活动丨《绝区零》音乐平台活动现已开启"
-      },
-      {
-        "id": "zzz:79887210",
-        "game": "zzz",
-        "name": "「全新放送」活动说明",
-        "kind": "event",
-        "start": "2026-12-02T06:00:00+08:00",
-        "end": "2027-01-12T03:59:00+08:00",
-        "source": "https://www.miyoushe.com/zzz/article/79887210",
-        "rawTitle": "「全新放送」活动说明"
-      },
-      {
-        "id": "zzz:79887994",
-        "game": "zzz",
-        "name": "「潜能预演·惊雷飞羽」活动说明",
-        "kind": "event",
-        "start": "2026-12-02T06:00:00+08:00",
-        "end": "2027-01-13T05:59:00+08:00",
-        "source": "https://www.miyoushe.com/zzz/article/79887994",
-        "rawTitle": "「潜能预演·惊雷飞羽」活动说明"
-      },
-      {
-        "id": "zzz:79886909",
-        "game": "zzz",
-        "name": "「特别访客」活动说明",
-        "kind": "event",
-        "start": "2026-12-02T06:00:00+08:00",
-        "end": "2027-02-24T05:59:00+08:00",
-        "source": "https://www.miyoushe.com/zzz/article/79886909",
-        "rawTitle": "「特别访客」活动说明"
-      },
-      {
-        "id": "zzz:79904838",
-        "game": "zzz",
-        "name": "3.4版本「长日终尽」更新公告",
-        "kind": "version",
-        "start": "2026-12-02T06:00:00+08:00",
-        "end": "2027-01-13T06:00:00+08:00",
-        "source": "https://www.miyoushe.com/zzz/article/79904838",
-        "rawTitle": "3.4版本「长日终尽」更新公告"
-      },
-      {
-        "id": "zzz:79855979",
-        "game": "zzz",
-        "name": "3.4版本限时频段",
+        "id": "endfield:7201",
+        "game": "endfield",
+        "name": "「致每一个飘游之愿」重构寻访1与「飘行申领」重构申领1开放",
         "kind": "banner",
-        "start": "2026-12-02T06:00:00+08:00",
-        "end": "2027-01-12T14:59:00+08:00",
-        "source": "https://www.miyoushe.com/zzz/article/79855979",
-        "rawTitle": "3.4版本限时频段"
+        "start": "2026-11-25T00:00:00+08:00",
+        "end": "2026-12-16T11:59:00+08:00",
+        "source": "https://endfield.hypergryph.com/news/7201",
+        "rawTitle": "「致每一个飘游之愿」重构寻访1与「飘行申领」重构申领1开放"
       },
       {
-        "id": "zzz:80088728",
-        "game": "zzz",
-        "name": "「畅所欲言茶话会!」活动说明",
-        "kind": "event",
-        "start": "2026-12-09T10:00:00+08:00",
-        "end": "2027-01-04T03:59:00+08:00",
-        "source": "https://www.miyoushe.com/zzz/article/80088728",
-        "rawTitle": "「畅所欲言茶话会!」活动说明"
+        "id": "endfield:8535",
+        "game": "endfield",
+        "name": "「锻砧、行囊与蜜糖」特许寻访",
+        "kind": "banner",
+        "start": "2026-11-25T00:00:00+08:00",
+        "end": "2026-12-23T11:59:00+08:00",
+        "source": "https://endfield.hypergryph.com/news/8535",
+        "rawTitle": "「锻砧、行囊与蜜糖」特许寻访说明"
       },
       {
-        "id": "zzz:80173379",
-        "game": "zzz",
-        "name": "「先遣赏金-区域巡防」活动说明",
-        "kind": "event",
-        "start": "2026-12-14T04:00:00+08:00",
-        "end": "2026-12-19T03:59:00+08:00",
-        "source": "https://www.miyoushe.com/zzz/article/80173379",
-        "rawTitle": "「先遣赏金-区域巡防」活动说明"
+        "id": "endfield:7200",
+        "game": "endfield",
+        "name": "「绯红瑰宝」重构寻访1与「赤獠申领」重构申领1开放",
+        "kind": "banner",
+        "start": "2026-12-16T12:00:00+08:00",
+        "end": null,
+        "source": "https://endfield.hypergryph.com/news/7200",
+        "rawTitle": "「绯红瑰宝」重构寻访1与「赤獠申领」重构申领1开放"
       },
       {
-        "id": "zzz:80247776",
-        "game": "zzz",
-        "name": "「心意不可思议！」活动说明",
+        "id": "endfield:5977",
+        "game": "endfield",
+        "name": "「分拣吧！管礼员」趣味活动",
         "kind": "event",
-        "start": "2026-12-16T10:00:00+08:00",
-        "end": "2027-01-04T03:59:00+08:00",
-        "source": "https://www.miyoushe.com/zzz/article/80247776",
-        "rawTitle": "「心意不可思议！」活动说明"
-      },
-      {
-        "id": "zzz:80431255",
-        "game": "zzz",
-        "name": "「『嗯呢』从天降」活动说明",
-        "kind": "event",
-        "start": "2026-12-23T10:00:00+08:00",
-        "end": "2027-01-12T03:59:00+08:00",
-        "source": "https://www.miyoushe.com/zzz/article/80431255",
-        "rawTitle": "「『嗯呢』从天降」活动说明"
-      },
-      {
-        "id": "zzz:80431842",
-        "game": "zzz",
-        "name": "「满格音浪大作战」活动说明",
-        "kind": "event",
-        "start": "2026-12-23T10:00:00+08:00",
-        "end": "2027-01-12T03:59:00+08:00",
-        "source": "https://www.miyoushe.com/zzz/article/80431842",
-        "rawTitle": "「满格音浪大作战」活动说明"
+        "start": "2026-12-23T12:00:00+08:00",
+        "end": null,
+        "source": "https://endfield.hypergryph.com/news/5977",
+        "rawTitle": "「分拣吧！管礼员」趣味活动说明"
       }
     ]
   },
   "status": {
+    "wuwa": {
+      "game": "wuwa",
+      "ok": true,
+      "fetchedAt": "2026-12-25T12:57:14.748Z",
+      "count": 14
+    },
     "arknights": {
       "game": "arknights",
       "ok": true,
-      "fetchedAt": "2026-12-25T04:17:35.159Z",
+      "fetchedAt": "2026-12-25T12:57:14.748Z",
       "count": 8
     },
-    "endfield": {
-      "game": "endfield",
+    "zzz": {
+      "game": "zzz",
       "ok": true,
-      "fetchedAt": "2026-12-25T04:17:35.159Z",
-      "count": 4
-    },
-    "wuwa": {
-      "game": "wuwa",
-      "ok": false,
-      "fetchedAt": "2026-12-25T04:17:35.159Z",
-      "error": "fetch failed（cause: Connect Timeout Error (attempted addresses: 103.158.16.142:443, 103.158.16.140:443, 103.158.16.147:443, 103.158.16.143:443, 103.158.16.145:443, 103.158.16.146:443, 103.158.16.141:443, 103.158.16.144:443, timeout: 10000ms)）",
-      "count": 14
+      "fetchedAt": "2026-12-25T12:57:14.748Z",
+      "count": 20
     },
     "hsr": {
       "game": "hsr",
       "ok": true,
-      "fetchedAt": "2026-12-25T04:17:35.159Z",
+      "fetchedAt": "2026-12-25T12:57:14.748Z",
       "count": 13
     },
     "genshin": {
       "game": "genshin",
       "ok": true,
-      "fetchedAt": "2026-12-25T04:17:35.159Z",
+      "fetchedAt": "2026-12-25T12:57:14.748Z",
       "count": 15
     },
-    "zzz": {
-      "game": "zzz",
+    "endfield": {
+      "game": "endfield",
       "ok": true,
-      "fetchedAt": "2026-12-25T04:17:35.159Z",
-      "count": 20
+      "fetchedAt": "2026-12-25T12:57:14.748Z",
+      "count": 4
     }
   }
 }
